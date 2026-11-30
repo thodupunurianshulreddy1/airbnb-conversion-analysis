@@ -1,0 +1,1306 @@
+listing_id,neighbourhood,room_type,bedrooms,accommodates,nightly_price,cleaning_fee,rating,review_count,min_nights,occupancy_rate,source
+IA-1960114,Paris 3e - Le Marais,Entire home/apt,1,2,235.88,,4.98,144,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-2009743,Paris 3e - Le Marais,Entire home/apt,1,2,229.0,,4.84,277,4,0.43,Inside Airbnb Paris 2026-09-16
+IA-41106,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,345.8,,4.79,126,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-44130,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,309.0,,4.32,79,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-70586,Paris 3e - Le Marais,Entire home/apt,1,3,318.33,,4.9,172,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-105210,Paris 3e - Le Marais,Entire home/apt,1,2,260.75,,4.87,343,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-2302860,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,193.54,,4.93,712,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-2402498,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,253.0,,4.86,28,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-287674,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,236.33,,4.85,378,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-302727,Paris 3e - Le Marais,Entire home/apt,1,2,164.25,,4.43,142,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-2591345,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,512.0,,4.86,354,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-2625402,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,327.67,,4.9,158,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-2668473,Paris 3e - Le Marais,Entire home/apt,1,4,255.0,,4.88,226,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-406902,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,189.5,,4.59,354,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-2768408,Paris 3e - Le Marais,Entire home/apt,1,2,278.0,,4.9,68,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-2820550,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,177.0,,4.72,99,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-429194,Paris 3e - Le Marais,Entire home/apt,1,4,223.67,,4.95,169,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-2936646,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,367.0,,4.91,11,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-2954932,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,288.33,,4.76,139,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-528769,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,182.67,,4.66,83,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-543878,Paris 3e - Le Marais,Entire home/apt,1,2,350.0,,4.92,26,15,0.08,Inside Airbnb Paris 2026-09-16
+IA-568394,Paris 3e - Le Marais,Entire home/apt,1,2,409.0,,4.87,78,5,0.28,Inside Airbnb Paris 2026-09-16
+IA-599419,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,235.67,,4.75,236,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-601294,Paris 3e - Le Marais,Entire home/apt,1,3,197.67,,4.8,120,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-657696,Paris 3e - Le Marais,Entire home/apt,1,2,360.93,,4.78,132,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-666408,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,284.6,,5.0,21,5,0.12,Inside Airbnb Paris 2026-09-16
+IA-3402526,Paris 3e - Le Marais,Entire home/apt,1,3,327.71,,4.92,122,4,0.17,Inside Airbnb Paris 2026-09-16
+IA-686977,Paris 3e - Le Marais,Entire home/apt,1,3,409.0,,4.63,234,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-729482,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,250.0,,4.84,205,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-3580508,Paris 3e - Le Marais,Entire home/apt,1,2,190.86,,4.95,119,7,0.35,Inside Airbnb Paris 2026-09-16
+IA-3593483,Paris 3e - Le Marais,Entire home/apt,1,2,247.67,,4.92,49,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-770730,Paris 3e - Le Marais,Entire home/apt,1,4,321.0,,4.78,212,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-784863,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,289.33,,4.78,135,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-786714,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,244.25,,4.87,255,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-3695478,Paris 3e - Le Marais,Entire home/apt,1,2,154.0,,4.78,77,3,0.43,Inside Airbnb Paris 2026-09-16
+IA-813906,Paris 3e - Le Marais,Entire home/apt,1,2,151.0,,4.82,76,4,0.14,Inside Airbnb Paris 2026-09-16
+IA-3810758,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,204.0,,4.88,83,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-830294,Paris 3e - Le Marais,Entire home/apt,1,3,395.0,,4.7,60,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-844016,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,376.75,,4.94,36,4,0.03,Inside Airbnb Paris 2026-09-16
+IA-895521,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,262.5,,4.94,170,5,0.2,Inside Airbnb Paris 2026-09-16
+IA-4245705,Paris 3e - Le Marais,Entire home/apt,1,4,335.0,,4.74,216,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-4389986,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,258.75,,4.94,179,4,0.43,Inside Airbnb Paris 2026-09-16
+IA-1014961,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,280.83,,4.24,67,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-4584600,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,336.67,,4.56,132,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-4721885,Paris 3e - Le Marais,Entire home/apt,1,2,236.93,,4.92,456,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-4772732,Paris 3e - Le Marais,Entire home/apt,1,2,254.0,,4.78,605,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-4877726,Paris 3e - Le Marais,Entire home/apt,1,4,260.0,,4.57,37,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-1202028,Paris 3e - Le Marais,Entire home/apt,1,4,247.0,,4.61,143,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-5053522,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,144.0,,4.37,109,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1230433,Paris 3e - Le Marais,Entire home/apt,1,3,396.2,,4.91,76,4,0.26,Inside Airbnb Paris 2026-09-16
+IA-1261480,Paris 3e - Le Marais,Entire home/apt,1,2,165.0,,4.73,116,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-5187809,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,289.14,,4.89,46,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-5256190,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,197.45,,4.88,91,24,0.7,Inside Airbnb Paris 2026-09-16
+IA-1292975,Paris 3e - Le Marais,Entire home/apt,1,4,143.0,,4.86,174,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-5317510,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,191.67,,4.96,139,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-1338258,Paris 3e - Le Marais,Entire home/apt,1,2,425.6,,4.97,63,5,0.06,Inside Airbnb Paris 2026-09-16
+IA-5670623,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,243.67,,4.95,152,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-5678736,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,167.0,,4.7,957,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1607546,Paris 3e - Le Marais,Entire home/apt,1,2,365.6,,4.83,108,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1680372,Paris 3e - Le Marais,Entire home/apt,1,4,236.67,,4.6,142,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-6050562,Paris 3e - Le Marais,Entire home/apt,1,2,319.33,,4.52,52,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-6098722,Paris 3e - Le Marais,Entire home/apt,1,2,280.0,,4.92,229,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1758586,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,297.5,,4.68,180,1,0.63,Inside Airbnb Paris 2026-09-16
+IA-1866733,Paris 3e - Le Marais,Entire home/apt,1,3,349.5,,4.86,282,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-6359154,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,224.0,,4.94,267,5,0.68,Inside Airbnb Paris 2026-09-16
+IA-4472508,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,537.5,,4.84,101,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-6495864,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,216.0,,4.61,72,3,0.63,Inside Airbnb Paris 2026-09-16
+IA-4568802,Paris 3e - Le Marais,Entire home/apt,1,4,175.0,,4.64,349,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-6735550,Paris 3e - Le Marais,Entire home/apt,1,3,272.5,,4.63,464,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-6794735,Paris 3e - Le Marais,Entire home/apt,1,2,706.67,,4.94,162,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-6873516,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,231.92,,4.55,53,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-8339404,Paris 3e - Le Marais,Entire home/apt,1,1,119.0,,4.78,147,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-6906287,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,233.63,,4.73,41,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-7028004,Paris 3e - Le Marais,Entire home/apt,1,2,206.1,,4.89,70,10,0.05,Inside Airbnb Paris 2026-09-16
+IA-7082833,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,272.67,,4.91,177,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-7137704,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,170.2,,4.63,81,5,0.31,Inside Airbnb Paris 2026-09-16
+IA-8713349,Paris 3e - Le Marais,Entire home/apt,1,2,168.75,,4.86,28,4,0.14,Inside Airbnb Paris 2026-09-16
+IA-7453242,Paris 3e - Le Marais,Entire home/apt,1,2,355.0,,4.82,171,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-9060136,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,288.67,,4.91,124,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-7590664,Paris 3e - Le Marais,Entire home/apt,1,3,297.75,,4.81,154,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-8020842,Paris 3e - Le Marais,Entire home/apt,1,2,280.0,,4.91,279,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-9244179,Paris 3e - Le Marais,Entire home/apt,1,2,115.75,,4.83,208,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-9299549,Paris 3e - Le Marais,Entire home/apt,1,2,260.5,,4.74,50,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-8101025,Paris 3e - Le Marais,Entire home/apt,1,4,205.5,,4.87,114,4,0.28,Inside Airbnb Paris 2026-09-16
+IA-8134584,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,288.0,,4.72,270,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-8145708,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,333.0,,4.76,50,7,0.04,Inside Airbnb Paris 2026-09-16
+IA-9486445,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,195.0,,4.88,235,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-11666452,Paris 3e - Le Marais,Entire home/apt,1,2,297.5,,4.72,54,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-11710116,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,185.0,,4.81,901,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-9592042,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,511.17,,4.92,118,7,0.12,Inside Airbnb Paris 2026-09-16
+IA-9649701,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,452.5,,4.95,78,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-12086177,Paris 3e - Le Marais,Entire home/apt,1,1,266.6,,4.96,27,5,0.12,Inside Airbnb Paris 2026-09-16
+IA-12152177,Paris 3e - Le Marais,Entire home/apt,1,4,444.5,,4.83,18,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-9853928,Paris 3e - Le Marais,Entire home/apt,1,2,291.0,,4.94,154,4,0.31,Inside Airbnb Paris 2026-09-16
+IA-12315460,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,205.67,,4.92,320,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-10036763,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,268.71,,4.86,206,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-10049679,Paris 3e - Le Marais,Entire home/apt,1,4,400.0,,4.66,459,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-12517324,Paris 3e - Le Marais,Entire home/apt,1,2,314.0,,4.87,323,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-10110662,Paris 3e - Le Marais,Entire home/apt,1,3,354.5,,4.42,12,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-12582823,Paris 3e - Le Marais,Entire home/apt,1,4,359.33,,4.91,80,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-10508140,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,356.75,,4.95,110,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-12894879,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,355.67,,4.91,120,3,0.48,Inside Airbnb Paris 2026-09-16
+IA-12908253,Paris 3e - Le Marais,Entire home/apt,1,2,191.57,,4.97,77,7,0.35,Inside Airbnb Paris 2026-09-16
+IA-12997480,Paris 3e - Le Marais,Entire home/apt,1,4,472.0,,4.82,163,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-10740199,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,224.0,,4.96,242,5,0.68,Inside Airbnb Paris 2026-09-16
+IA-13070412,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,205.67,,4.51,45,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-13070722,Paris 3e - Le Marais,Entire home/apt,1,5,184.0,,4.49,495,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-10824038,Paris 3e - Le Marais,Entire home/apt,1,3,302.5,,4.95,323,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-10926834,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,202.75,,4.84,80,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-13128443,Paris 3e - Le Marais,Entire home/apt,1,2,320.0,,4.95,44,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-11165535,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,148.0,,4.76,510,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-13287556,Paris 3e - Le Marais,Entire home/apt,1,5,195.14,,4.58,26,7,0.15,Inside Airbnb Paris 2026-09-16
+IA-13323184,Paris 3e - Le Marais,Entire home/apt,1,2,170.25,,4.75,84,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-11313221,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,366.67,,4.6,20,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-11382221,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,474.67,,4.9,20,6,0.16,Inside Airbnb Paris 2026-09-16
+IA-11428616,Paris 3e - Le Marais,Entire home/apt,1,3,340.0,,4.84,201,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-13588638,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,315.67,,4.99,72,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-11790990,Paris 3e - Le Marais,Entire home/apt,1,5,344.0,,4.75,117,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-11869772,Paris 3e - Le Marais,Entire home/apt,1,3,298.75,,4.69,35,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-16620140,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,295.6,,4.8,57,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-13744204,Paris 3e - Le Marais,Entire home/apt,1,4,216.0,,4.62,139,3,0.65,Inside Airbnb Paris 2026-09-16
+IA-16670822,Paris 3e - Le Marais,Entire home/apt,1,2,232.4,,4.98,59,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-13774748,Paris 3e - Le Marais,Entire home/apt,1,2,225.67,,4.78,351,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-16687693,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,131.4,,4.63,116,5,0.34,Inside Airbnb Paris 2026-09-16
+IA-16760016,Paris 3e - Le Marais,Entire home/apt,1,2,249.8,,4.66,388,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-17234670,Paris 3e - Le Marais,Entire home/apt,1,2,162.5,,4.83,159,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-17266239,Paris 3e - Le Marais,Entire home/apt,1,2,176.25,,4.94,86,4,0.12,Inside Airbnb Paris 2026-09-16
+IA-17375684,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,317.73,,4.78,175,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-14143598,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,383.25,,4.91,130,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-14160782,Paris 3e - Le Marais,Entire home/apt,1,4,328.0,,4.76,310,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-17565324,Paris 3e - Le Marais,Entire home/apt,1,2,178.0,,4.87,182,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-14416677,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,402.53,,4.88,89,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-14568778,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,367.5,,4.52,109,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-17623014,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,173.5,,4.87,252,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-14610837,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,287.67,,4.9,78,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-14893603,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,354.83,,4.88,126,6,0.36,Inside Airbnb Paris 2026-09-16
+IA-15049044,Paris 3e - Le Marais,Entire home/apt,1,2,317.67,,4.97,129,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-15341692,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,366.0,,4.92,142,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-15444834,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,244.33,,4.93,146,5,0.63,Inside Airbnb Paris 2026-09-16
+IA-15448248,Paris 3e - Le Marais,Entire home/apt,1,2,204.67,,4.83,497,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-15538610,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,259.0,,4.95,21,3,0.37,Inside Airbnb Paris 2026-09-16
+IA-15728979,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,234.0,,4.82,83,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-15977297,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,198.75,,4.83,120,4,0.2,Inside Airbnb Paris 2026-09-16
+IA-16073695,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,227.93,,4.85,264,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-16318413,Paris 3e - Le Marais,Entire home/apt,1,2,254.5,,4.56,96,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-16363720,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,189.75,,4.78,209,4,0.51,Inside Airbnb Paris 2026-09-16
+IA-16388958,Paris 3e - Le Marais,Entire home/apt,1,4,562.52,,4.86,95,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-16528974,Paris 3e - Le Marais,Entire home/apt,1,6,369.0,,4.35,293,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-16531667,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,248.0,,4.86,298,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-18648717,Paris 3e - Le Marais,Entire home/apt,1,2,198.0,,4.78,234,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-18660025,Paris 3e - Le Marais,Entire home/apt,1,4,266.67,,4.82,93,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-16565911,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,462.67,,4.84,70,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-16600568,Paris 3e - Le Marais,Entire home/apt,1,1,109.83,,4.84,68,6,0.43,Inside Airbnb Paris 2026-09-16
+IA-18702248,Paris 3e - Le Marais,Entire home/apt,1,4,328.5,,4.54,180,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-18705203,Paris 3e - Le Marais,Entire home/apt,1,2,205.0,,4.56,283,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-18705648,Paris 3e - Le Marais,Entire home/apt,1,4,278.0,,4.39,157,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-18726223,Paris 3e - Le Marais,Entire home/apt,1,2,118.0,,4.62,110,3,0.48,Inside Airbnb Paris 2026-09-16
+IA-17210946,Paris 3e - Le Marais,Entire home/apt,1,2,163.0,,4.66,171,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-19839283,Paris 3e - Le Marais,Entire home/apt,1,2,382.75,,4.85,149,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-18906923,Paris 3e - Le Marais,Entire home/apt,1,2,414.25,,4.85,179,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-18923568,Paris 3e - Le Marais,Entire home/apt,1,4,179.0,,4.19,130,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-18931548,Paris 3e - Le Marais,Entire home/apt,1,2,214.0,,4.97,174,5,0.7,Inside Airbnb Paris 2026-09-16
+IA-18991660,Paris 3e - Le Marais,Entire home/apt,1,2,238.8,,4.87,152,5,0.4,Inside Airbnb Paris 2026-09-16
+IA-21580672,Paris 3e - Le Marais,Entire home/apt,1,4,368.5,,3.67,3,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21581133,Paris 3e - Le Marais,Entire home/apt,1,3,264.0,,4.2,5,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-18998489,Paris 3e - Le Marais,Entire home/apt,1,4,315.0,,4.72,601,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-21581134,Paris 3e - Le Marais,Entire home/apt,1,5,308.0,,4.67,3,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21581137,Paris 3e - Le Marais,Entire home/apt,1,4,352.0,,4.75,4,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21581142,Paris 3e - Le Marais,Entire home/apt,1,4,220.0,,4.56,16,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21581153,Paris 3e - Le Marais,Entire home/apt,1,3,198.0,,4.27,11,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21581161,Paris 3e - Le Marais,Entire home/apt,1,5,368.5,,4.19,16,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21581164,Paris 3e - Le Marais,Entire home/apt,1,3,192.5,,4.3,33,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-21589847,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,332.5,,4.93,68,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-21602549,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,234.0,,4.9,20,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-21609871,Paris 3e - Le Marais,Entire home/apt,1,3,220.0,,4.48,21,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-19140662,Paris 3e - Le Marais,Entire home/apt,1,2,296.6,,4.95,121,5,0.03,Inside Airbnb Paris 2026-09-16
+IA-21960582,Paris 3e - Le Marais,Entire home/apt,1,4,176.0,,4.13,16,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-19153591,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,401.0,,4.96,165,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-19188835,Paris 3e - Le Marais,Entire home/apt,1,2,603.38,,4.86,226,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-19188941,Paris 3e - Le Marais,Entire home/apt,1,2,210.45,,4.84,112,7,0.35,Inside Airbnb Paris 2026-09-16
+IA-22043798,Paris 3e - Le Marais,Entire home/apt,1,2,331.6,,4.99,112,5,0.31,Inside Airbnb Paris 2026-09-16
+IA-22324502,Paris 3e - Le Marais,Entire home/apt,1,2,414.67,,4.91,53,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-22664366,Paris 3e - Le Marais,Entire home/apt,1,4,272.0,,4.47,215,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-19562602,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,443.0,,4.76,449,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-22750791,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,333.0,,4.97,37,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-22845851,Paris 3e - Le Marais,Entire home/apt,1,2,299.2,,4.87,193,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-22855116,Paris 3e - Le Marais,Entire home/apt,1,4,165.5,,4.65,138,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-22925880,Paris 3e - Le Marais,Entire home/apt,1,2,119.0,,4.74,605,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-23010593,Paris 3e - Le Marais,Entire home/apt,1,4,284.5,,4.8,90,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-23019454,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,278.5,,4.72,201,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-19814507,Paris 3e - Le Marais,Entire home/apt,1,2,247.0,,4.86,168,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-19815149,Paris 3e - Le Marais,Entire home/apt,1,4,390.64,,4.82,190,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-19816274,Paris 3e - Le Marais,Entire home/apt,1,4,426.25,,4.9,99,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-23260028,Paris 3e - Le Marais,Entire home/apt,1,4,384.5,,4.82,88,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-23448357,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,417.5,,4.92,128,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-20117297,Paris 3e - Le Marais,Entire home/apt,1,4,375.5,,4.78,23,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-20124171,Paris 3e - Le Marais,Entire home/apt,1,4,311.33,,4.68,552,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-20276796,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,414.0,,4.97,171,1,0.63,Inside Airbnb Paris 2026-09-16
+IA-20313940,Paris 3e - Le Marais,Entire home/apt,1,2,252.0,,4.94,111,5,0.37,Inside Airbnb Paris 2026-09-16
+IA-23760286,Paris 3e - Le Marais,Entire home/apt,1,2,250.0,,4.9,201,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-20386695,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,204.33,,4.67,302,6,0.7,Inside Airbnb Paris 2026-09-16
+IA-20587573,Paris 3e - Le Marais,Entire home/apt,1,6,355.0,,4.23,26,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-20629175,Paris 3e - Le Marais,Entire home/apt,1,5,341.0,,4.6,5,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-24005399,Paris 3e - Le Marais,Entire home/apt,1,4,460.29,,4.77,13,7,0.04,Inside Airbnb Paris 2026-09-16
+IA-24257758,Paris 3e - Le Marais,Entire home/apt,1,5,298.0,,4.63,94,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-20811240,Paris 3e - Le Marais,Entire home/apt,1,5,341.0,,4.67,3,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-20907628,Paris 3e - Le Marais,Entire home/apt,1,6,275.0,,4.33,24,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-21109087,Paris 3e - Le Marais,Entire home/apt,1,2,177.0,,4.85,150,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-21133304,Paris 3e - Le Marais,Entire home/apt,1,2,321.33,,4.88,108,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-24619544,Paris 3e - Le Marais,Entire home/apt,1,2,247.0,,4.79,68,6,0.16,Inside Airbnb Paris 2026-09-16
+IA-21221984,Paris 3e - Le Marais,Entire home/apt,1,3,266.5,,4.92,117,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-25077990,Paris 3e - Le Marais,Entire home/apt,1,6,352.0,,4.6,40,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-25088200,Paris 3e - Le Marais,Entire home/apt,1,4,376.29,,4.89,71,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-25392196,Paris 3e - Le Marais,Entire home/apt,1,2,228.5,,4.84,204,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-25502909,Paris 3e - Le Marais,Entire home/apt,1,2,244.4,,4.94,18,4,0.26,Inside Airbnb Paris 2026-09-16
+IA-26436551,Paris 3e - Le Marais,Entire home/apt,1,2,184.0,,4.9,52,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-25539133,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,168.67,,4.56,18,3,0.4,Inside Airbnb Paris 2026-09-16
+IA-26490570,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,219.5,,4.75,151,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-26508622,Paris 3e - Le Marais,Entire home/apt,1,4,223.0,,4.95,61,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-28882470,Paris 3e - Le Marais,Entire home/apt,1,3,349.75,,4.91,111,4,0.12,Inside Airbnb Paris 2026-09-16
+IA-26054239,Paris 3e - Le Marais,Entire home/apt,1,4,239.0,,4.63,334,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-29513251,Paris 3e - Le Marais,Entire home/apt,1,6,418.0,,4.49,43,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-26297389,Paris 3e - Le Marais,Entire home/apt,1,4,163.5,,4.94,161,1,0.63,Inside Airbnb Paris 2026-09-16
+IA-26322512,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,290.0,,4.96,73,7,0.38,Inside Airbnb Paris 2026-09-16
+IA-26621502,Paris 3e - Le Marais,Entire home/apt,1,3,245.0,,4.73,56,5,0.12,Inside Airbnb Paris 2026-09-16
+IA-29817307,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,395.0,,4.89,135,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-29841953,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,339.5,,4.89,106,3,0.37,Inside Airbnb Paris 2026-09-16
+IA-26771469,Paris 3e - Le Marais,Entire home/apt,1,4,305.5,,4.75,374,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-30035513,Paris 3e - Le Marais,Entire home/apt,1,2,155.0,,4.23,173,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-26981822,Paris 3e - Le Marais,Entire home/apt,1,2,171.33,,4.85,143,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-27148822,Paris 3e - Le Marais,Entire home/apt,1,2,286.67,,4.94,66,3,0.54,Inside Airbnb Paris 2026-09-16
+IA-27210506,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,167.4,,4.85,191,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-30410638,Paris 3e - Le Marais,Entire home/apt,1,3,211.5,,4.56,234,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-27421505,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,125.67,,4.35,49,3,0.43,Inside Airbnb Paris 2026-09-16
+IA-27496960,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,371.0,,4.84,57,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-27709725,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,326.0,,4.9,51,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-30748016,Paris 3e - Le Marais,Entire home/apt,1,2,501.2,,4.89,18,5,0.08,Inside Airbnb Paris 2026-09-16
+IA-27846829,Paris 3e - Le Marais,Entire home/apt,1,2,280.0,,4.76,651,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-30790084,Paris 3e - Le Marais,Entire home/apt,1,4,268.27,,4.96,112,3,0.4,Inside Airbnb Paris 2026-09-16
+IA-28020393,Paris 3e - Le Marais,Entire home/apt,1,2,253.91,,4.86,155,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-28221286,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,297.75,,4.92,38,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-28245141,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,295.5,,5.0,15,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-28281320,Paris 3e - Le Marais,Entire home/apt,1,2,206.0,,4.51,302,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-28304540,Paris 3e - Le Marais,Entire home/apt,1,3,391.5,,4.88,8,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-31099132,Paris 3e - Le Marais,Entire home/apt,1,2,270.4,,4.94,94,5,0.31,Inside Airbnb Paris 2026-09-16
+IA-28509517,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,347.86,,4.91,486,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-28579723,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,135.8,,4.66,203,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-31232503,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,465.51,,4.98,285,2,0.63,Inside Airbnb Paris 2026-09-16
+IA-31346050,Paris 3e - Le Marais,Entire home/apt,1,4,179.0,,4.35,144,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-29116487,Paris 3e - Le Marais,Entire home/apt,1,4,298.44,,4.7,312,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-29119694,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,308.0,,4.95,19,5,0.34,Inside Airbnb Paris 2026-09-16
+IA-29269298,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,236.67,,4.96,89,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-31515719,Paris 3e - Le Marais,Entire home/apt,1,2,200.0,,5.0,12,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-34073337,Paris 3e - Le Marais,Entire home/apt,1,4,225.0,,4.68,41,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-31587609,Paris 3e - Le Marais,Entire home/apt,1,4,498.0,,4.59,290,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-31688783,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,184.0,,4.7,149,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-31893824,Paris 3e - Le Marais,Entire home/apt,1,2,293.67,,4.94,17,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-31918532,Paris 3e - Le Marais,Entire home/apt,1,3,207.33,,4.83,146,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-31995425,Paris 3e - Le Marais,Entire home/apt,1,2,169.67,,4.89,214,2,0.65,Inside Airbnb Paris 2026-09-16
+IA-32016868,Paris 3e - Le Marais,Entire home/apt,1,2,172.25,,4.91,259,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-34806114,Paris 3e - Le Marais,Entire home/apt,1,4,294.0,,4.45,96,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-32496648,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,224.67,,4.92,158,3,0.57,Inside Airbnb Paris 2026-09-16
+IA-35118576,Paris 3e - Le Marais,Entire home/apt,1,2,556.5,,4.83,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-35177199,Paris 3e - Le Marais,Entire home/apt,1,4,330.0,,4.15,27,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-35193495,Paris 3e - Le Marais,Entire home/apt,1,4,226.33,,4.93,283,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-35257958,Paris 3e - Le Marais,Entire home/apt,1,2,188.14,,4.76,21,7,0.08,Inside Airbnb Paris 2026-09-16
+IA-32668757,Paris 3e - Le Marais,Entire home/apt,1,4,325.0,,4.72,71,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-32672680,Paris 3e - Le Marais,Entire home/apt,1,2,250.0,,4.56,140,1,0.65,Inside Airbnb Paris 2026-09-16
+IA-35366367,Paris 3e - Le Marais,Entire home/apt,1,2,266.75,,4.87,61,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-32743089,Paris 3e - Le Marais,Entire home/apt,1,2,461.33,,4.9,89,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-32980483,Paris 3e - Le Marais,Entire home/apt,1,3,325.0,,4.54,74,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-35612220,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,312.33,,4.96,53,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-33041031,Paris 3e - Le Marais,Entire home/apt,1,2,195.0,,4.81,67,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-35806784,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,342.2,,4.97,31,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-35830055,Paris 3e - Le Marais,Entire home/apt,1,2,378.5,,4.95,161,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-35992511,Paris 3e - Le Marais,Entire home/apt,1,3,248.67,,4.93,390,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-33670440,Paris 3e - Le Marais,Entire home/apt,1,4,190.67,,4.73,274,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-36237923,Paris 3e - Le Marais,Entire home/apt,1,2,250.5,,4.79,81,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-36342895,Paris 3e - Le Marais,Entire home/apt,1,3,287.5,,4.9,201,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-36349461,Paris 3e - Le Marais,Entire home/apt,1,2,283.0,,4.99,143,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-36612324,Paris 3e - Le Marais,Entire home/apt,1,4,169.67,,4.86,121,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-34304562,Paris 3e - Le Marais,Entire home/apt,1,4,267.33,,4.32,19,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-39792159,Paris 3e - Le Marais,Entire home/apt,1,1,305.0,,4.78,111,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-39792292,Paris 3e - Le Marais,Entire home/apt,1,2,325.0,,4.5,6,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-39792469,Paris 3e - Le Marais,Entire home/apt,1,2,424.0,,4.83,24,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-39792581,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,207.0,,4.86,542,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-37233541,Paris 3e - Le Marais,Entire home/apt,1,4,212.5,,4.69,335,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-40191844,Paris 3e - Le Marais,Entire home/apt,1,2,392.0,,4.79,129,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-37524425,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,250.0,,4.91,34,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-40303538,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,194.0,,4.86,14,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-37880435,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,237.5,,4.82,134,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-38084567,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,104.28,,4.94,54,28,0.46,Inside Airbnb Paris 2026-09-16
+IA-38214805,Paris 3e - Le Marais,Entire home/apt,1,2,243.0,,4.79,374,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-38400664,Paris 3e - Le Marais,Entire home/apt,1,4,383.33,,4.89,207,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-38488292,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,156.75,,3.67,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-40666545,Paris 3e - Le Marais,Entire home/apt,1,2,413.5,,5.0,88,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-40793285,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,245.67,,4.95,131,3,0.51,Inside Airbnb Paris 2026-09-16
+IA-38797274,Paris 3e - Le Marais,Entire home/apt,1,2,296.0,,4.93,15,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-39021862,Paris 3e - Le Marais,Entire home/apt,1,2,368.33,,4.9,29,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-39206167,Paris 3e - Le Marais,Entire home/apt,1,4,174.0,,4.72,220,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-39247537,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,337.5,,5.0,29,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-41227602,Paris 3e - Le Marais,Entire home/apt,1,4,273.5,,4.73,263,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-39317773,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,230.93,,4.78,106,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-39335300,Paris 3e - Le Marais,Entire home/apt,1,2,170.0,,4.63,216,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-41423750,Paris 3e - Le Marais,Entire home/apt,1,4,213.67,,4.64,242,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-41425667,Paris 3e - Le Marais,Entire home/apt,1,2,338.5,,4.83,176,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-41439826,Paris 3e - Le Marais,Entire home/apt,1,4,558.0,,4.78,68,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-41440302,Paris 3e - Le Marais,Entire home/apt,1,4,484.0,,4.85,97,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-41554435,Paris 3e - Le Marais,Entire home/apt,1,3,259.4,,4.95,37,5,0.28,Inside Airbnb Paris 2026-09-16
+IA-39751845,Paris 3e - Le Marais,Entire home/apt,1,4,338.75,,4.87,69,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-40026221,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,266.5,,4.82,66,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-41791209,Paris 3e - Le Marais,Entire home/apt,1,4,313.43,,4.6,10,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-41876822,Paris 3e - Le Marais,Entire home/apt,1,4,182.68,,4.88,92,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-45502171,Paris 3e - Le Marais,Entire home/apt,1,5,205.67,,4.68,40,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-45984379,Paris 3e - Le Marais,Entire home/apt,1,2,319.67,,4.78,32,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-42482037,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,185.67,,4.82,51,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-42577570,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,211.6,,4.93,15,6,0.16,Inside Airbnb Paris 2026-09-16
+IA-42641240,Paris 3e - Le Marais,Entire home/apt,1,2,201.0,,4.85,61,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-43018241,Paris 3e - Le Marais,Entire home/apt,1,2,449.0,,4.9,90,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-43068428,Paris 3e - Le Marais,Entire home/apt,1,2,221.5,,4.84,128,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-43267724,Paris 3e - Le Marais,Entire home/apt,1,2,155.0,,4.68,78,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-43355435,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,627.5,,5.0,3,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-47378888,Paris 3e - Le Marais,Entire home/apt,1,4,731.81,,4.75,162,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-43447869,Paris 3e - Le Marais,Entire home/apt,1,2,145.0,,4.39,123,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-47537969,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,406.0,,4.86,130,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-47538303,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,486.0,,4.84,148,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-47538500,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,278.6,,4.78,101,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-43504335,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,374.33,,4.58,136,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-47744101,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,191.8,,4.83,132,1,0.65,Inside Airbnb Paris 2026-09-16
+IA-43532997,Paris 3e - Le Marais,Entire home/apt,1,3,283.33,,4.88,41,3,0.4,Inside Airbnb Paris 2026-09-16
+IA-47869317,Paris 3e - Le Marais,Entire home/apt,1,6,384.0,,4.89,165,2,0.6,Inside Airbnb Paris 2026-09-16
+IA-47870054,Paris 3e - Le Marais,Entire home/apt,1,6,358.0,,4.92,162,2,0.6,Inside Airbnb Paris 2026-09-16
+IA-48218656,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,461.0,,4.83,83,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-48218657,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,387.0,,4.89,116,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-48218660,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,308.0,,4.5,30,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-48392163,Paris 3e - Le Marais,Entire home/apt,1,2,165.5,,4.8,5,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-43973760,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,436.0,,4.96,269,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-48421060,Paris 3e - Le Marais,Entire home/apt,1,2,196.25,,4.96,181,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-48434115,Paris 3e - Le Marais,Entire home/apt,1,6,252.0,,4.46,125,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-48462444,Paris 3e - Le Marais,Entire home/apt,1,3,245.33,,4.62,157,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-48462453,Paris 3e - Le Marais,Entire home/apt,1,4,257.0,,4.61,137,2,0.68,Inside Airbnb Paris 2026-09-16
+IA-43998535,Paris 3e - Le Marais,Entire home/apt,1,3,266.5,,4.67,36,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-44167361,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,237.0,,4.67,9,10,0.11,Inside Airbnb Paris 2026-09-16
+IA-49022095,Paris 3e - Le Marais,Entire home/apt,1,4,332.5,,4.55,67,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-49380387,Paris 3e - Le Marais,Entire home/apt,1,4,251.33,,4.67,166,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-44474887,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,330.5,,4.57,42,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-44525203,Paris 3e - Le Marais,Entire home/apt,1,4,201.0,,4.8,134,3,0.63,Inside Airbnb Paris 2026-09-16
+IA-49668220,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,451.59,,4.8,81,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-49703869,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,298.0,,4.53,49,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-49972383,Paris 3e - Le Marais,Entire home/apt,1,2,186.5,,4.94,18,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-49994120,Paris 3e - Le Marais,Entire home/apt,1,2,185.25,,4.92,13,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-45094919,Paris 3e - Le Marais,Entire home/apt,1,2,363.2,,4.95,42,4,0.2,Inside Airbnb Paris 2026-09-16
+IA-45175027,Paris 3e - Le Marais,Entire home/apt,1,2,173.67,,4.95,42,6,0.33,Inside Airbnb Paris 2026-09-16
+IA-45232020,Paris 3e - Le Marais,Entire home/apt,1,3,195.17,,4.8,108,3,0.48,Inside Airbnb Paris 2026-09-16
+IA-50135572,Paris 3e - Le Marais,Entire home/apt,1,3,177.0,,4.89,55,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-50167680,Paris 3e - Le Marais,Entire home/apt,1,2,165.0,,4.62,112,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-50184607,Paris 3e - Le Marais,Entire home/apt,1,4,309.0,,4.62,164,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-50259024,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,204.0,,4.64,11,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-50451954,Paris 3e - Le Marais,Entire home/apt,1,3,275.0,,4.3,50,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-50319987,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,292.0,,4.73,11,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-50559128,Paris 3e - Le Marais,Entire home/apt,1,4,319.0,,4.53,219,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-50565467,Paris 3e - Le Marais,Entire home/apt,1,2,122.67,,4.55,127,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-50587645,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,578.0,,4.75,138,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-50665535,Paris 3e - Le Marais,Entire home/apt,1,3,357.33,,4.81,36,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-51898246,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,154.31,,4.97,39,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-51976427,Paris 3e - Le Marais,Entire home/apt,1,2,610.0,,5.0,41,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-50718122,Paris 3e - Le Marais,Entire home/apt,1,2,275.5,,4.96,55,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-52276141,Paris 3e - Le Marais,Entire home/apt,1,2,623.67,,4.95,20,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-51297265,Paris 3e - Le Marais,Entire home/apt,1,3,260.0,,4.9,30,4,0.12,Inside Airbnb Paris 2026-09-16
+IA-52902843,Paris 3e - Le Marais,Entire home/apt,1,3,240.0,,4.36,39,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-51344711,Paris 3e - Le Marais,Entire home/apt,1,2,331.67,,4.97,106,1,0.65,Inside Airbnb Paris 2026-09-16
+IA-53020314,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,282.5,,4.77,65,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-53039770,Paris 3e - Le Marais,Entire home/apt,1,4,262.5,,4.88,218,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-51551026,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,228.67,,4.95,133,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-51570817,Paris 3e - Le Marais,Entire home/apt,1,4,319.5,,4.72,148,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-51575239,Paris 3e - Le Marais,Entire home/apt,1,2,545.0,,4.87,91,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-53069134,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,182.0,,4.67,198,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-51575478,Paris 3e - Le Marais,Entire home/apt,1,3,212.67,,4.88,129,3,0.54,Inside Airbnb Paris 2026-09-16
+IA-51677707,Paris 3e - Le Marais,Entire home/apt,1,4,268.0,,4.73,187,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-52149354,Paris 3e - Le Marais,Entire home/apt,1,2,205.0,,4.86,37,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-53259322,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,253.0,,4.93,14,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-53352347,Paris 3e - Le Marais,Entire home/apt,1,6,169.0,,4.67,118,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-52631530,Paris 3e - Le Marais,Entire home/apt,1,2,170.0,,4.76,119,3,0.6,Inside Airbnb Paris 2026-09-16
+IA-53357624,Paris 3e - Le Marais,Entire home/apt,1,8,325.0,,4.32,123,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-602157698163460835,Paris 3e - Le Marais,Entire home/apt,1,4,280.0,,4.59,127,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-53459497,Paris 3e - Le Marais,Entire home/apt,1,2,600.0,,5.0,26,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-603369270341042354,Paris 3e - Le Marais,Entire home/apt,1,5,327.1,,4.29,126,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-609349933086402886,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,348.6,,4.38,8,5,0.03,Inside Airbnb Paris 2026-09-16
+IA-53551394,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,217.0,,4.9,29,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-610501914345300689,Paris 3e - Le Marais,Entire home/apt,1,4,406.5,,4.75,122,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-611314050121104985,Paris 3e - Le Marais,Entire home/apt,1,4,531.0,,4.94,275,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-53584501,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,411.0,,4.98,98,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-614531351396256191,Paris 3e - Le Marais,Entire home/apt,1,2,161.93,,4.83,41,7,0.23,Inside Airbnb Paris 2026-09-16
+IA-614808328116792421,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,294.33,,4.56,41,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-53699232,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,366.0,,4.78,36,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-617504632426018146,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,219.0,,4.59,80,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-617720246343774610,Paris 3e - Le Marais,Entire home/apt,1,2,323.93,,4.39,51,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-617927465300434260,Paris 3e - Le Marais,Entire home/apt,1,2,174.6,,5.0,26,5,0.06,Inside Airbnb Paris 2026-09-16
+IA-618442543008929958,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,315.0,,4.95,109,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-53827846,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,246.9,,4.93,14,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-53840067,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,272.4,,4.87,23,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-619503980801727095,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,568.5,,4.97,79,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-53933509,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,415.0,,4.75,80,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-623721914625964170,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,684.5,,4.9,31,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-624382215757347447,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,327.67,,4.29,7,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-54153204,Paris 3e - Le Marais,Entire home/apt,1,5,187.14,,4.56,93,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-628259901803416608,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,291.67,,4.91,75,3,0.37,Inside Airbnb Paris 2026-09-16
+IA-628870620220743359,Paris 3e - Le Marais,Entire home/apt,1,4,553.0,,4.79,164,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-629371739217999890,Paris 3e - Le Marais,Entire home/apt,1,2,136.5,,4.61,176,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-629493828696136450,Paris 3e - Le Marais,Entire home/apt,1,2,220.52,,4.68,57,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-630360475198455267,Paris 3e - Le Marais,Entire home/apt,1,4,369.0,,4.71,182,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-54326834,Paris 3e - Le Marais,Entire home/apt,1,2,402.97,,4.85,68,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-513955834786195152,Paris 3e - Le Marais,Entire home/apt,1,2,261.0,,4.97,69,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-632695291800038442,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,285.0,,4.97,72,5,0.28,Inside Airbnb Paris 2026-09-16
+IA-633040826716575814,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,476.5,,4.95,37,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-633075056825804055,Paris 3e - Le Marais,Entire home/apt,1,2,183.33,,4.92,51,3,0.37,Inside Airbnb Paris 2026-09-16
+IA-633333929678229469,Paris 3e - Le Marais,Entire home/apt,1,2,202.67,,4.98,66,4,0.34,Inside Airbnb Paris 2026-09-16
+IA-539511919541238457,Paris 3e - Le Marais,Entire home/apt,1,2,260.67,,4.83,30,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-637356174863122190,Paris 3e - Le Marais,Entire home/apt,1,2,396.67,,5.0,70,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-638232788616972911,Paris 3e - Le Marais,Entire home/apt,1,4,306.0,,4.82,39,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-638998849484213946,Paris 3e - Le Marais,Entire home/apt,1,4,357.33,,4.91,88,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-639548123298850646,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,439.5,,4.94,54,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-641876139325049101,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,222.33,,4.92,63,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-644035163946993913,Paris 3e - Le Marais,Entire home/apt,1,5,396.5,,4.6,15,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-562926022537600546,Paris 3e - Le Marais,Entire home/apt,1,2,311.93,,4.89,64,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-646894872699863203,Paris 3e - Le Marais,Entire home/apt,1,2,208.5,,4.81,83,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-567203041871937714,Paris 3e - Le Marais,Entire home/apt,1,2,156.4,,5.0,37,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-649713248320628923,Paris 3e - Le Marais,Entire home/apt,1,2,468.0,,4.98,65,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-649716956249652333,Paris 3e - Le Marais,Entire home/apt,1,4,539.0,,4.96,28,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-649727835716152086,Paris 3e - Le Marais,Entire home/apt,1,2,334.0,,4.64,22,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-649727963206761880,Paris 3e - Le Marais,Entire home/apt,1,1,305.0,,4.76,108,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-649728101075192221,Paris 3e - Le Marais,Entire home/apt,1,1,229.6,,4.69,125,1,0.63,Inside Airbnb Paris 2026-09-16
+IA-649757871498904374,Paris 3e - Le Marais,Entire home/apt,1,2,334.0,,4.56,9,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-649757946322549186,Paris 3e - Le Marais,Entire home/apt,1,1,263.0,,4.72,111,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-649760534086541795,Paris 3e - Le Marais,Entire home/apt,1,2,397.0,,4.83,53,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-572270657321874526,Paris 3e - Le Marais,Entire home/apt,1,2,176.0,,4.86,7,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-651474590205795091,Paris 3e - Le Marais,Entire home/apt,1,2,281.0,,4.72,36,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-653141554635923069,Paris 3e - Le Marais,Entire home/apt,1,2,185.5,,4.72,90,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-575114009814957859,Paris 3e - Le Marais,Entire home/apt,1,4,259.0,,4.72,109,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-653567531392859166,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,179.0,,4.84,141,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-655148208877440654,Paris 3e - Le Marais,Entire home/apt,1,4,331.5,,5.0,17,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-655575747899716331,Paris 3e - Le Marais,Entire home/apt,1,2,300.0,,4.99,70,4,0.43,Inside Airbnb Paris 2026-09-16
+IA-656360488882177591,Paris 3e - Le Marais,Entire home/apt,1,4,353.3,,4.92,232,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-580802360725449241,Paris 3e - Le Marais,Entire home/apt,1,4,211.5,,4.65,216,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-660134952321408642,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,261.0,,5.0,21,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-660598046776579150,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,302.5,,4.78,63,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-662811780643327798,Paris 3e - Le Marais,Entire home/apt,1,2,130.0,,4.71,7,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-663748064090460862,Paris 3e - Le Marais,Entire home/apt,1,4,347.5,,4.86,56,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-664176898930406747,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,495.0,,5.0,149,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-664316429318479821,Paris 3e - Le Marais,Entire home/apt,1,2,330.0,,5.0,8,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-667046684593428296,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,249.0,,4.86,56,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-667215224388038884,Paris 3e - Le Marais,Entire home/apt,1,2,299.67,,5.0,26,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-595388113153954690,Paris 3e - Le Marais,Entire home/apt,1,4,484.0,,4.58,19,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-668662923525402669,Paris 3e - Le Marais,Entire home/apt,1,3,350.83,,5.0,20,6,0.13,Inside Airbnb Paris 2026-09-16
+IA-595546674335083185,Paris 3e - Le Marais,Entire home/apt,1,3,142.5,,4.92,50,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-668852085317778296,Paris 3e - Le Marais,Entire home/apt,1,4,319.48,,4.82,57,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-668870336336770380,Paris 3e - Le Marais,Entire home/apt,1,4,270.9,,4.72,61,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-669953945543820432,Paris 3e - Le Marais,Entire home/apt,1,4,295.32,,4.8,112,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-671641178106894928,Paris 3e - Le Marais,Entire home/apt,1,2,216.5,,4.95,40,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-605310314048727161,Paris 3e - Le Marais,Entire home/apt,1,4,468.8,,4.48,97,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-678663711399168741,Paris 3e - Le Marais,Entire home/apt,1,4,285.46,,4.74,74,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-723020019097158032,Paris 3e - Le Marais,Entire home/apt,1,4,450.5,,4.89,202,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-678801311545049107,Paris 3e - Le Marais,Entire home/apt,1,2,440.5,,4.82,28,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-680009603681345184,Paris 3e - Le Marais,Entire home/apt,1,2,650.33,,4.85,60,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-680319926124770923,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,243.0,,4.51,63,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-680957893816934963,Paris 3e - Le Marais,Entire home/apt,1,2,196.0,,4.91,22,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-724598567450502810,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,555.5,,5.0,65,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-682237697776546890,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,465.0,,4.99,80,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-683172497893551246,Paris 3e - Le Marais,Entire home/apt,1,2,439.0,,4.84,44,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-686008478793670427,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,216.0,,4.69,65,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-734497152542216113,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,421.0,,4.87,55,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-689048161854585544,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,253.91,,4.83,80,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-696194748798652051,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,137.0,,4.62,42,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-696400038119917853,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,178.0,,4.7,137,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-741063028981425289,Paris 3e - Le Marais,Entire home/apt,1,2,183.0,,5.0,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-741165720177943832,Paris 3e - Le Marais,Entire home/apt,1,2,133.0,,4.61,44,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-742643522462150539,Paris 3e - Le Marais,Entire home/apt,1,4,365.5,,4.99,71,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-743167104558641398,Paris 3e - Le Marais,Entire home/apt,1,2,296.0,,5.0,6,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-743350614310550714,Paris 3e - Le Marais,Entire home/apt,1,4,210.8,,4.96,45,5,0.45,Inside Airbnb Paris 2026-09-16
+IA-704783970104471706,Paris 3e - Le Marais,Entire home/apt,1,2,187.5,,4.65,195,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-704852484931397128,Paris 3e - Le Marais,Entire home/apt,1,5,321.9,,4.45,80,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-745399056094269098,Paris 3e - Le Marais,Entire home/apt,1,4,213.67,,4.73,51,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-709236387155644977,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,300.5,,4.79,75,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-710023299557568466,Paris 3e - Le Marais,Entire home/apt,1,4,321.0,,4.26,102,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-710078854056814891,Paris 3e - Le Marais,Entire home/apt,1,4,293.0,,4.33,119,1,0.65,Inside Airbnb Paris 2026-09-16
+IA-711281728126742268,Paris 3e - Le Marais,Entire home/apt,1,2,310.0,,4.89,18,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-712929361813913364,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,469.67,,4.99,81,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-713460236530844660,Paris 3e - Le Marais,Entire home/apt,1,4,344.06,,4.69,32,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-713463300699603565,Paris 3e - Le Marais,Entire home/apt,1,4,261.44,,4.63,48,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-713465350912961272,Paris 3e - Le Marais,Entire home/apt,1,4,261.44,,4.77,47,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-713468857485022395,Paris 3e - Le Marais,Entire home/apt,1,4,271.6,,4.54,24,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-713475548181529592,Paris 3e - Le Marais,Entire home/apt,1,2,197.0,,4.91,33,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-750654512060290549,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,247.33,,4.98,41,6,0.36,Inside Airbnb Paris 2026-09-16
+IA-751898496487703766,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,602.0,,4.76,157,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-716778413436841768,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,340.5,,4.91,54,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-717320758804826104,Paris 3e - Le Marais,Entire home/apt,1,4,216.5,,4.95,66,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-752787406239893919,Paris 3e - Le Marais,Entire home/apt,1,2,552.47,,5.0,19,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-718802394806836270,Paris 3e - Le Marais,Entire home/apt,1,2,249.0,,4.93,15,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-718803092833996812,Paris 3e - Le Marais,Entire home/apt,1,2,284.5,,4.6,25,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-719260404175973778,Paris 3e - Le Marais,Entire home/apt,1,4,407.0,,4.64,170,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-754940494734338285,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,360.0,,4.92,61,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-725919077861186252,Paris 3e - Le Marais,Entire home/apt,1,4,267.0,,4.48,23,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-728850609178287143,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,224.0,,4.97,66,2,0.51,Inside Airbnb Paris 2026-09-16
+IA-757202142829619730,Paris 4e - Hotel-de-Ville,Entire home/apt,1,6,370.1,,4.81,116,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-757847483564943269,Paris 3e - Le Marais,Entire home/apt,1,4,335.83,,5.0,26,6,0.2,Inside Airbnb Paris 2026-09-16
+IA-763782730293167735,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,699.0,,5.0,27,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-764220529270457260,Paris 3e - Le Marais,Entire home/apt,1,3,203.7,,4.65,62,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-765086892851588535,Paris 3e - Le Marais,Entire home/apt,1,5,308.0,,4.6,43,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-828243789679868516,Paris 3e - Le Marais,Entire home/apt,1,2,243.0,,4.98,42,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-828800034043503841,Paris 3e - Le Marais,Entire home/apt,1,2,351.08,,4.88,49,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-829499438522743065,Paris 3e - Le Marais,Entire home/apt,1,4,163.6,,3.0,2,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-829522392835028935,Paris 3e - Le Marais,Entire home/apt,1,4,294.67,,4.33,6,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-767230490947810113,Paris 3e - Le Marais,Entire home/apt,1,2,173.67,,3.75,12,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-769255872920387220,Paris 3e - Le Marais,Entire home/apt,1,4,192.0,,4.71,48,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-832509728909803340,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,225.83,,4.94,49,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-770933411545518527,Paris 3e - Le Marais,Entire home/apt,1,4,311.35,,4.25,44,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-771428204731271120,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,266.75,,4.79,29,4,0.08,Inside Airbnb Paris 2026-09-16
+IA-834568476352681136,Paris 3e - Le Marais,Entire home/apt,1,2,295.5,,4.97,97,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-772889721823825799,Paris 3e - Le Marais,Entire home/apt,1,4,403.5,,4.7,94,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-774714097570988180,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,270.0,,4.86,37,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-775381222128092059,Paris 3e - Le Marais,Entire home/apt,1,4,405.33,,4.91,75,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-776727235963707382,Paris 3e - Le Marais,Entire home/apt,1,4,258.67,,4.74,150,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-839081354976498495,Paris 3e - Le Marais,Entire home/apt,1,2,248.0,,4.58,53,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-841766842121709006,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,218.0,,4.7,263,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-783371566770276002,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,233.5,,4.99,90,1,0.65,Inside Airbnb Paris 2026-09-16
+IA-847037420864242515,Paris 3e - Le Marais,Entire home/apt,1,2,260.0,,4.67,15,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-847715381171712021,Paris 3e - Le Marais,Entire home/apt,1,2,260.5,,4.88,48,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-849825446246271223,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,139.83,,4.88,51,6,0.39,Inside Airbnb Paris 2026-09-16
+IA-789697396265358820,Paris 3e - Le Marais,Entire home/apt,1,4,254.5,,4.83,48,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-790204309991909444,Paris 3e - Le Marais,Entire home/apt,1,4,359.47,,4.94,82,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-853001147106559571,Paris 3e - Le Marais,Entire home/apt,1,2,296.0,,4.91,23,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-854972984597876890,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,284.67,,4.78,241,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-795664746450878251,Paris 3e - Le Marais,Entire home/apt,1,2,248.5,,4.91,43,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-856513299632943216,Paris 3e - Le Marais,Entire home/apt,1,2,237.0,,4.83,60,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-857905423948825994,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,276.59,,4.82,17,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-798626053067116987,Paris 3e - Le Marais,Entire home/apt,1,2,294.5,,4.94,31,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-858595303472935758,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,227.0,,4.83,241,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-799284820118872407,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,243.0,,4.48,164,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-800074353806352247,Paris 3e - Le Marais,Entire home/apt,1,4,299.06,,4.71,82,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-861322086202667468,Paris 3e - Le Marais,Entire home/apt,1,2,268.25,,5.0,18,4,0.06,Inside Airbnb Paris 2026-09-16
+IA-802077035414612380,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,210.0,,4.87,89,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-802775136588859104,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,533.5,,5.0,27,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-802949855940717511,Paris 3e - Le Marais,Entire home/apt,1,2,362.2,,4.97,29,5,0.28,Inside Airbnb Paris 2026-09-16
+IA-804111520316874039,Paris 3e - Le Marais,Entire home/apt,1,2,375.0,,5.0,2,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-805605864584517448,Paris 3e - Le Marais,Entire home/apt,1,4,175.2,,4.42,91,2,0.6,Inside Airbnb Paris 2026-09-16
+IA-865167796213399129,Paris 3e - Le Marais,Entire home/apt,1,2,251.5,,4.93,30,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-806955585435872942,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,432.0,,4.79,33,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-807621953313106532,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,435.33,,4.95,81,3,0.63,Inside Airbnb Paris 2026-09-16
+IA-807781230798388650,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,477.67,,4.98,44,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-813482355550332219,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,220.75,,4.7,96,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-818780648040655961,Paris 3e - Le Marais,Entire home/apt,1,2,403.0,,4.97,62,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-873177344560144252,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,252.0,,4.5,120,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-873605870435506565,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,386.0,,4.8,50,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-821581820504438356,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,328.0,,4.62,133,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-821638322882455591,Paris 3e - Le Marais,Entire home/apt,1,2,242.0,,4.92,73,3,0.43,Inside Airbnb Paris 2026-09-16
+IA-874364434949252337,Paris 3e - Le Marais,Entire home/apt,1,4,304.5,,4.92,182,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-874422737342601987,Paris 3e - Le Marais,Entire home/apt,1,4,275.5,,4.75,12,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-892713399235226696,Paris 3e - Le Marais,Entire home/apt,1,2,161.67,,4.74,174,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-892789162511469919,Paris 3e - Le Marais,Entire home/apt,1,2,330.3,,4.96,49,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-876022458800178257,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,304.33,,4.81,64,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-877576317827517108,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,382.5,,4.97,38,4,0.34,Inside Airbnb Paris 2026-09-16
+IA-877608979496315982,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,351.0,,5.0,22,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-879035821663767570,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,409.0,,4.96,53,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-908545597376109179,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,423.0,,4.64,14,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-879394367289531966,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,568.0,,4.71,49,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-880462047308507179,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,254.5,,4.84,55,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-881726671505333013,Paris 3e - Le Marais,Entire home/apt,1,2,304.0,,5.0,22,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-883221759656879966,Paris 3e - Le Marais,Entire home/apt,1,3,315.0,,4.76,75,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-887438574974971312,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,308.0,,4.9,78,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-887564401839602705,Paris 3e - Le Marais,Entire home/apt,1,4,490.45,,4.96,25,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-914589489874529751,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,175.0,,4.93,112,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-889000004547632535,Paris 3e - Le Marais,Entire home/apt,1,2,309.5,,4.82,55,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-916470218961909870,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,342.5,,4.97,35,4,0.51,Inside Airbnb Paris 2026-09-16
+IA-916558288214170287,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,163.5,,4.94,16,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-917403013364841476,Paris 3e - Le Marais,Entire home/apt,1,2,171.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-896054592555205425,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,408.5,,4.89,27,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-918599295890464918,Paris 3e - Le Marais,Entire home/apt,1,4,328.9,,5.0,27,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-898314169790656514,Paris 3e - Le Marais,Entire home/apt,1,2,514.75,,5.0,76,4,0.6,Inside Airbnb Paris 2026-09-16
+IA-901404716091425425,Paris 3e - Le Marais,Entire home/apt,1,2,228.67,,4.87,38,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-921705101982340967,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,266.33,,4.81,58,6,0.7,Inside Airbnb Paris 2026-09-16
+IA-921716743136038560,Paris 3e - Le Marais,Entire home/apt,1,1,118.83,,4.58,43,6,0.62,Inside Airbnb Paris 2026-09-16
+IA-921792200016588927,Paris 3e - Le Marais,Entire home/apt,1,3,357.5,,5.0,53,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-922328420329694112,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,242.0,,5.0,25,5,0.17,Inside Airbnb Paris 2026-09-16
+IA-903434364509087937,Paris 3e - Le Marais,Entire home/apt,1,4,332.0,,4.83,92,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-923068799872122568,Paris 3e - Le Marais,Entire home/apt,1,4,325.5,,4.88,136,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-923090058927879583,Paris 3e - Le Marais,Entire home/apt,1,4,355.0,,4.87,63,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-904903944280753314,Paris 3e - Le Marais,Entire home/apt,1,3,377.0,,5.0,63,2,0.51,Inside Airbnb Paris 2026-09-16
+IA-923338852539980907,Paris 3e - Le Marais,Entire home/apt,1,2,254.5,,4.92,38,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-905149661134538866,Paris 3e - Le Marais,Entire home/apt,1,2,354.0,,4.9,20,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-905708551467366422,Paris 3e - Le Marais,Entire home/apt,1,2,105.0,,4.41,256,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-925148795900440381,Paris 3e - Le Marais,Entire home/apt,1,4,142.0,,4.4,40,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-909930171388857643,Paris 3e - Le Marais,Entire home/apt,1,2,260.67,,4.81,16,3,0.37,Inside Airbnb Paris 2026-09-16
+IA-926704525531489438,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,509.0,,4.97,58,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-943966539016431788,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,331.0,,5.0,9,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-927909796679316092,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,225.33,,4.67,15,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-947861000326744125,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,420.0,,4.85,149,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-948397365511986969,Paris 3e - Le Marais,Entire home/apt,1,2,367.5,,4.82,62,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-930875402341954724,Paris 3e - Le Marais,Entire home/apt,1,2,192.86,,4.69,150,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-951892774727416603,Paris 3e - Le Marais,Entire home/apt,1,2,234.28,,4.89,46,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-953674802809286844,Paris 3e - Le Marais,Entire home/apt,1,2,210.0,,4.59,29,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-934710746088843560,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,254.5,,4.77,13,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-934883575905718674,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,252.33,,4.83,47,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-935200450052939307,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,459.33,,4.96,28,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-957145252650733957,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,368.0,,4.85,41,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-959191871798711238,Paris 3e - Le Marais,Entire home/apt,1,4,183.0,,4.32,91,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-936899442584721759,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,225.0,,4.9,61,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-959285207419665883,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,350.5,,5.0,16,4,0.28,Inside Airbnb Paris 2026-09-16
+IA-937618431729935370,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,311.67,,5.0,11,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-960685261370114846,Paris 3e - Le Marais,Entire home/apt,1,2,207.9,,5.0,5,7,0.19,Inside Airbnb Paris 2026-09-16
+IA-938045760988398342,Paris 3e - Le Marais,Entire home/apt,1,6,271.7,,4.57,171,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-938311017672843270,Paris 3e - Le Marais,Entire home/apt,1,4,686.5,,4.17,6,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-939725100377294662,Paris 3e - Le Marais,Entire home/apt,1,4,558.0,,4.84,144,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-965325261115093836,Paris 3e - Le Marais,Entire home/apt,1,2,221.0,,4.4,15,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-966128619059428126,Paris 3e - Le Marais,Entire home/apt,1,4,202.67,,4.85,40,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-966385920969942326,Paris 3e - Le Marais,Entire home/apt,1,2,262.0,,4.61,57,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-942545319169014492,Paris 3e - Le Marais,Entire home/apt,1,2,231.8,,5.0,22,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-968802257621974586,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,337.5,,4.67,99,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-943216102963763702,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,277.5,,4.76,112,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-943396921002764161,Paris 3e - Le Marais,Entire home/apt,1,4,274.0,,4.32,38,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-971653879215299603,Paris 3e - Le Marais,Entire home/apt,1,2,254.0,,4.96,23,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-972671062232990979,Paris 3e - Le Marais,Entire home/apt,1,4,208.0,,5.0,8,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-991087208339052743,Paris 3e - Le Marais,Entire home/apt,1,4,145.0,,4.88,234,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-991950077013253108,Paris 3e - Le Marais,Entire home/apt,1,4,242.0,,4.74,31,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-995082240997467844,Paris 3e - Le Marais,Entire home/apt,1,2,457.0,,5.0,5,4,0.08,Inside Airbnb Paris 2026-09-16
+IA-996248087678148991,Paris 3e - Le Marais,Entire home/apt,1,3,256.0,,4.52,186,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-977255718431166974,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,258.67,,4.75,71,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-977283806456544687,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,273.75,,4.78,23,4,0.31,Inside Airbnb Paris 2026-09-16
+IA-977459246091638106,Paris 3e - Le Marais,Entire home/apt,1,3,159.75,,4.71,24,4,0.14,Inside Airbnb Paris 2026-09-16
+IA-997548138431237857,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,191.0,,4.77,35,5,0.26,Inside Airbnb Paris 2026-09-16
+IA-997654447545531278,Paris 3e - Le Marais,Entire home/apt,1,2,325.33,,4.98,44,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-998306987442807008,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,148.5,,5.0,46,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-979425213918592493,Paris 4e - Hotel-de-Ville,Entire home/apt,1,6,370.5,,4.87,55,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-982378611327591666,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,154.67,,4.5,40,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1001598074047188859,Paris 3e - Le Marais,Entire home/apt,1,4,361.5,,4.77,35,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-982551615828789693,Paris 3e - Le Marais,Entire home/apt,1,4,266.67,,4.78,9,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-982601086616681845,Paris 3e - Le Marais,Entire home/apt,1,2,224.0,,4.88,49,3,0.48,Inside Airbnb Paris 2026-09-16
+IA-1003030656223951588,Paris 3e - Le Marais,Entire home/apt,1,4,150.17,,5.0,3,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-983764250604543153,Paris 3e - Le Marais,Entire home/apt,1,2,228.0,,4.83,135,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-984470459796742385,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,230.0,,4.71,199,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1004317981302077853,Paris 3e - Le Marais,Entire home/apt,1,3,301.5,,4.79,24,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1004329336205874043,Paris 3e - Le Marais,Entire home/apt,1,2,176.0,,4.88,41,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-985416042530692572,Paris 3e - Le Marais,Entire home/apt,1,5,330.67,,4.6,148,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1005737629649915961,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,407.0,,5.0,13,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1006167383924938259,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,320.35,,4.75,61,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-987633733199297344,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,250.0,,4.51,70,3,0.68,Inside Airbnb Paris 2026-09-16
+IA-1006971434928437463,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,178.0,,4.74,27,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1007963064136670443,Paris 3e - Le Marais,Entire home/apt,1,3,280.0,,4.66,47,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-989049671616477404,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,256.33,,4.9,29,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-1008514374567223873,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,399.5,,4.97,39,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1008577455495321007,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,273.5,,4.92,61,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-989255591588417567,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,166.0,,4.99,215,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1008662179596872881,Paris 3e - Le Marais,Entire home/apt,1,4,441.0,,4.6,15,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-989598504540915997,Paris 3e - Le Marais,Entire home/apt,1,4,302.36,,4.8,91,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1009540007219976842,Paris 3e - Le Marais,Entire home/apt,1,4,257.0,,4.7,50,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1009597730622775853,Paris 3e - Le Marais,Entire home/apt,1,2,220.5,,4.86,7,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1009936708482815542,Paris 3e - Le Marais,Entire home/apt,1,3,193.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-993224454810809295,Paris 3e - Le Marais,Entire home/apt,1,2,331.0,,4.76,29,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1010003555138310499,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,358.5,,4.87,31,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1010026024356958065,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,288.67,,4.89,9,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1030109219567939715,Paris 3e - Le Marais,Entire home/apt,1,2,174.0,,4.77,320,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1012883992259353218,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,341.5,,4.95,39,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1013741398658681248,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,330.8,,5.0,4,5,0.08,Inside Airbnb Paris 2026-09-16
+IA-1033980303676963303,Paris 3e - Le Marais,Entire home/apt,1,3,199.0,,4.42,59,2,0.51,Inside Airbnb Paris 2026-09-16
+IA-1034741256740803789,Paris 3e - Le Marais,Entire home/apt,1,2,321.5,,4.85,27,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1017400444196690747,Paris 3e - Le Marais,Entire home/apt,1,2,234.75,,4.85,73,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1018695461714964859,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,231.5,,4.54,39,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1021570610141919559,Paris 3e - Le Marais,Entire home/apt,1,4,133.0,,4.46,109,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-1042863359234449541,Paris 3e - Le Marais,Entire home/apt,1,2,140.6,,4.57,7,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1023202865462366081,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,302.33,,4.87,31,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1047626018049653365,Paris 3e - Le Marais,Entire home/apt,1,2,452.5,,4.86,44,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1049314123640895650,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,361.5,,4.83,18,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-1028280156899874240,Paris 3e - Le Marais,Entire home/apt,1,2,345.67,,5.0,41,3,0.37,Inside Airbnb Paris 2026-09-16
+IA-1028801040672753756,Paris 3e - Le Marais,Entire home/apt,1,2,285.0,,4.69,134,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1050047907165572806,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,325.33,,4.93,30,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-1052868039128449064,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,326.43,,4.94,35,4,0.31,Inside Airbnb Paris 2026-09-16
+IA-1071565871792846200,Paris 3e - Le Marais,Entire home/apt,1,4,264.07,,4.86,7,7,0.04,Inside Airbnb Paris 2026-09-16
+IA-1055606383002731450,Paris 3e - Le Marais,Entire home/apt,1,2,461.5,,4.98,41,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1074478664438446167,Paris 3e - Le Marais,Entire home/apt,1,4,462.0,,4.84,25,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1060763656090442125,Paris 3e - Le Marais,Entire home/apt,1,2,248.0,,4.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1060815761669384647,Paris 3e - Le Marais,Entire home/apt,1,4,420.0,,4.8,142,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1061924194955858727,Paris 3e - Le Marais,Entire home/apt,1,2,330.0,,4.74,38,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1078041331962527959,Paris 3e - Le Marais,Entire home/apt,1,6,294.67,,4.75,72,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1062410557675305243,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,573.33,,5.0,1,6,0.03,Inside Airbnb Paris 2026-09-16
+IA-1062418668927908112,Paris 3e - Le Marais,Entire home/apt,1,2,198.0,,4.88,8,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1063275752119914063,Paris 3e - Le Marais,Entire home/apt,1,2,355.67,,4.83,23,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1079051958017604906,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,358.28,,4.86,206,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1065360969445507987,Paris 3e - Le Marais,Entire home/apt,1,2,175.0,,4.98,53,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1065799290696529402,Paris 3e - Le Marais,Entire home/apt,1,4,481.95,,4.8,115,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1066056159357621770,Paris 3e - Le Marais,Entire home/apt,1,2,354.0,,5.0,5,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1081683706553598904,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,400.0,,4.71,28,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1083315863881811115,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,252.67,,4.58,26,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-1083912060344274534,Paris 3e - Le Marais,Entire home/apt,1,4,223.0,,4.45,11,6,0.13,Inside Airbnb Paris 2026-09-16
+IA-1070729729219241962,Paris 3e - Le Marais,Entire home/apt,1,4,297.0,,4.89,27,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1085260323643691692,Paris 3e - Le Marais,Entire home/apt,1,2,290.43,,4.96,95,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1095839091884665133,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,431.8,,5.0,6,5,0.08,Inside Airbnb Paris 2026-09-16
+IA-1098415980179709902,Paris 3e - Le Marais,Entire home/apt,1,2,226.0,,4.97,60,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1098655899308914090,Paris 3e - Le Marais,Entire home/apt,1,4,284.0,,4.98,46,3,0.6,Inside Airbnb Paris 2026-09-16
+IA-1099128786793407633,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,182.0,,4.97,30,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1099133942460638936,Paris 3e - Le Marais,Entire home/apt,1,2,281.33,,5.0,35,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1099789657391439920,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,250.5,,4.86,7,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1087465903370203170,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,284.0,,4.85,52,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1099992633212027655,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,113.0,,4.89,35,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1088431529031116188,Paris 3e - Le Marais,Entire home/apt,1,4,273.43,,4.81,100,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1100846309533657626,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,411.0,,4.76,21,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1101364793762599229,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,551.67,,5.0,22,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-1089746938803684413,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,415.0,,4.77,48,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1102201251562659999,Paris 3e - Le Marais,Entire home/apt,1,2,265.6,,4.92,38,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1090360775357334463,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,419.0,,4.91,58,3,0.54,Inside Airbnb Paris 2026-09-16
+IA-1103392028872931056,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,445.0,,4.81,21,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-1103598078131991348,Paris 3e - Le Marais,Entire home/apt,1,3,274.0,,4.95,19,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1091091185490058871,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,145.5,,4.15,34,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1104156287614093315,Paris 3e - Le Marais,Entire home/apt,1,2,166.67,,5.0,4,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-1104319099579475374,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,242.0,,4.88,34,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1104815233501892379,Paris 3e - Le Marais,Entire home/apt,1,2,349.5,,4.91,11,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1092096616555706928,Paris 3e - Le Marais,Entire home/apt,1,2,536.0,,4.93,30,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-1105022007624228885,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,295.5,,4.8,30,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1092768760523163961,Paris 3e - Le Marais,Entire home/apt,1,3,410.93,,4.68,98,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1106307430947856424,Paris 3e - Le Marais,Entire home/apt,1,3,653.0,,5.0,29,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1094064824158551988,Paris 3e - Le Marais,Entire home/apt,1,2,126.67,,4.6,40,3,0.6,Inside Airbnb Paris 2026-09-16
+IA-1108682503945277363,Paris 3e - Le Marais,Entire home/apt,1,2,280.5,,4.96,28,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-1108741370485532713,Paris 3e - Le Marais,Entire home/apt,1,2,239.67,,4.92,25,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1110192980687849213,Paris 3e - Le Marais,Entire home/apt,1,2,217.0,,4.88,8,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1121842884522760870,Paris 3e - Le Marais,Entire home/apt,1,2,180.67,,5.0,2,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1110701730829358054,Paris 3e - Le Marais,Entire home/apt,1,2,243.0,,4.91,81,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1122285091883473665,Paris 3e - Le Marais,Entire home/apt,1,2,285.5,,4.97,30,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1122430290796571035,Paris 3e - Le Marais,Entire home/apt,1,4,326.0,,4.85,68,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1110945449947453567,Paris 3e - Le Marais,Entire home/apt,1,2,206.0,,4.88,66,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-1111578769963708032,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,419.33,,5.0,7,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1112101119994100779,Paris 3e - Le Marais,Entire home/apt,1,2,371.0,,4.96,56,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-1113563358901701564,Paris 3e - Le Marais,Entire home/apt,1,3,533.5,,4.63,8,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1113760612128472910,Paris 3e - Le Marais,Entire home/apt,1,2,323.67,,5.0,27,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-1126019499270872990,Paris 3e - Le Marais,Entire home/apt,1,4,271.0,,4.47,36,1,0.68,Inside Airbnb Paris 2026-09-16
+IA-1114468301441390929,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,361.5,,4.73,75,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1126720965937701283,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,209.0,,4.72,43,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1115203314397194327,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,206.0,,5.0,11,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1116063928623755939,Paris 3e - Le Marais,Entire home/apt,1,2,169.0,,4.74,27,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1128838192409464933,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,734.6,,4.96,24,5,0.03,Inside Airbnb Paris 2026-09-16
+IA-1119375919228474146,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,177.5,,4.8,41,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1119646951817879406,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,262.5,,4.98,43,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-1130277861186311179,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,252.4,,4.95,22,5,0.2,Inside Airbnb Paris 2026-09-16
+IA-1130360530621094987,Paris 3e - Le Marais,Entire home/apt,1,4,223.0,,4.67,51,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1130485178570392568,Paris 3e - Le Marais,Entire home/apt,1,4,478.0,,5.0,45,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1131029324697714376,Paris 3e - Le Marais,Entire home/apt,1,3,420.0,,4.75,8,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1131069852133650699,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,337.0,,4.56,9,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1121181951482513513,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,286.0,,4.88,16,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1131148334478774871,Paris 3e - Le Marais,Entire home/apt,1,4,363.5,,4.8,51,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-1131221270837256466,Paris 3e - Le Marais,Entire home/apt,1,4,351.95,,4.85,101,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1131282252184411997,Paris 3e - Le Marais,Entire home/apt,1,4,591.65,,4.89,112,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1123278188477781692,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,190.0,,4.89,44,2,0.68,Inside Airbnb Paris 2026-09-16
+IA-1131686367424702684,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,325.0,,4.8,10,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1142787259254601091,Paris 3e - Le Marais,Entire home/apt,1,2,201.5,,4.83,12,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1132725827605578096,Paris 3e - Le Marais,Entire home/apt,1,2,532.0,,5.0,35,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1145620402378895257,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,252.0,,4.88,25,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1134624782424376999,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,155.33,,4.67,3,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-1135393312338888118,Paris 3e - Le Marais,Entire home/apt,1,2,154.0,,4.43,42,3,0.43,Inside Airbnb Paris 2026-09-16
+IA-1135542945726497492,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,361.25,,5.0,37,4,0.34,Inside Airbnb Paris 2026-09-16
+IA-1136046997286857159,Paris 3e - Le Marais,Entire home/apt,1,2,416.67,,5.0,5,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1136096022856762005,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,353.6,,4.79,89,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1136239885562328873,Paris 3e - Le Marais,Entire home/apt,1,4,293.0,,4.92,59,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1136256496955241784,Paris 3e - Le Marais,Entire home/apt,1,2,193.0,,5.0,3,4,0.06,Inside Airbnb Paris 2026-09-16
+IA-1136300664999305450,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,233.94,,4.56,88,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1149772113897219578,Paris 3e - Le Marais,Entire home/apt,1,2,282.6,,5.0,4,5,0.08,Inside Airbnb Paris 2026-09-16
+IA-1136865179275234304,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,187.0,,4.9,31,3,0.45,Inside Airbnb Paris 2026-09-16
+IA-1150607419181818005,Paris 3e - Le Marais,Entire home/apt,1,2,202.33,,4.95,39,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-1151113470648955621,Paris 3e - Le Marais,Entire home/apt,1,2,160.0,,4.9,29,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1151366145230813172,Paris 3e - Le Marais,Entire home/apt,1,3,239.33,,4.14,7,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1151999609383321613,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,234.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1152074633444127184,Paris 3e - Le Marais,Entire home/apt,1,3,210.0,,4.77,22,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-1152214553815541933,Paris 3e - Le Marais,Entire home/apt,1,2,151.0,,4.73,26,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1139268122130942882,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,208.67,,4.0,5,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1153367866712833461,Paris 3e - Le Marais,Entire home/apt,1,3,254.5,,4.65,17,4,0.06,Inside Airbnb Paris 2026-09-16
+IA-1139704773921522221,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,330.25,,4.95,61,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1153588262816703306,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,343.0,,4.73,59,2,0.68,Inside Airbnb Paris 2026-09-16
+IA-1140326535057619106,Paris 3e - Le Marais,Entire home/apt,1,4,207.0,,5.0,25,4,0.37,Inside Airbnb Paris 2026-09-16
+IA-1155128296169786325,Paris 3e - Le Marais,Entire home/apt,1,2,189.0,,5.0,17,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-1155536797000793696,Paris 3e - Le Marais,Entire home/apt,1,4,457.0,,4.9,93,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1141303191586226932,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,294.33,,4.98,58,3,0.54,Inside Airbnb Paris 2026-09-16
+IA-1141925182341652374,Paris 3e - Le Marais,Entire home/apt,1,2,198.5,,4.1,51,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1157338322631101880,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,332.67,,4.5,2,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1158765604732128378,Paris 3e - Le Marais,Entire home/apt,1,2,208.0,,4.89,9,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1144366610963007754,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,297.67,,4.98,41,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1160095774805602581,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,330.0,,5.0,27,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-1160218024402786882,Paris 3e - Le Marais,Entire home/apt,1,4,183.9,,4.61,122,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1173893480627453025,Paris 3e - Le Marais,Entire home/apt,1,2,175.0,,4.89,27,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1176088580044120745,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,315.5,,4.63,16,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1162071314595457103,Paris 3e - Le Marais,Entire home/apt,1,2,150.0,,4.61,126,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1162315181576447093,Paris 3e - Le Marais,Entire home/apt,1,4,217.33,,4.58,12,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1177510341168740374,Paris 3e - Le Marais,Entire home/apt,1,2,202.33,,5.0,34,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-1177571240370263932,Paris 3e - Le Marais,Entire home/apt,1,2,168.0,,4.69,16,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1162448754503730934,Paris 3e - Le Marais,Entire home/apt,1,2,140.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1162830251354507943,Paris 3e - Le Marais,Entire home/apt,1,2,300.0,,5.0,10,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-1163648367173120428,Paris 3e - Le Marais,Entire home/apt,1,3,170.67,,4.43,51,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-1163977520302926298,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,226.67,,4.85,55,3,0.4,Inside Airbnb Paris 2026-09-16
+IA-1164199993178308728,Paris 3e - Le Marais,Entire home/apt,1,4,464.0,,4.83,23,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1179581937207179499,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,558.4,,5.0,23,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1180318926275585523,Paris 3e - Le Marais,Entire home/apt,1,2,292.0,,5.0,18,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1165951830215387825,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,318.0,,4.58,19,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1166051268004349869,Paris 3e - Le Marais,Entire home/apt,1,2,249.0,,4.66,50,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-1166082200798014082,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,461.4,,5.0,18,5,0.03,Inside Airbnb Paris 2026-09-16
+IA-1166533720533546728,Paris 3e - Le Marais,Entire home/apt,1,2,176.0,,4.89,28,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-1181665089930171033,Paris 3e - Le Marais,Entire home/apt,1,4,260.0,,4.89,18,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1166870344731588912,Paris 3e - Le Marais,Entire home/apt,1,2,154.0,,4.77,242,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1167888083915453401,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,288.0,,4.75,59,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1183383155951540032,Paris 3e - Le Marais,Entire home/apt,1,2,181.5,,4.64,108,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1170230091795730407,Paris 3e - Le Marais,Entire home/apt,1,2,171.0,,4.88,26,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-1171134507786029638,Paris 3e - Le Marais,Entire home/apt,1,4,480.25,,4.92,13,4,0.06,Inside Airbnb Paris 2026-09-16
+IA-1185428372675589086,Paris 3e - Le Marais,Entire home/apt,1,2,220.0,,4.71,24,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1186127304627307735,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,172.0,,4.53,55,1,0.68,Inside Airbnb Paris 2026-09-16
+IA-1174498414573008423,Paris 3e - Le Marais,Entire home/apt,1,3,144.25,,4.89,19,4,0.12,Inside Airbnb Paris 2026-09-16
+IA-1175066579058105617,Paris 3e - Le Marais,Entire home/apt,1,3,235.67,,4.8,85,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1175257272612259652,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,264.0,,4.58,31,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1187421359294428921,Paris 3e - Le Marais,Entire home/apt,1,2,168.0,,4.59,34,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1175988909648219257,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,369.33,,4.71,24,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-1191063021083494773,Paris 3e - Le Marais,Entire home/apt,1,2,190.57,,4.76,145,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1205169119137211623,Paris 3e - Le Marais,Entire home/apt,1,2,186.25,,4.73,70,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1191107607102676025,Paris 4e - Hotel-de-Ville,Entire home/apt,1,6,400.0,,4.8,5,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1191213636953838048,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,200.0,,4.09,67,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1191820341559766574,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,199.67,,4.9,51,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1208728886680475310,Paris 3e - Le Marais,Entire home/apt,1,4,387.5,,4.86,84,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1210111075376517987,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,405.0,,4.76,87,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1210899731318618478,Paris 3e - Le Marais,Entire home/apt,1,2,230.0,,5.0,2,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1193392415972288169,Paris 3e - Le Marais,Entire home/apt,1,2,179.67,,4.77,22,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-1213601714225721574,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,417.0,,4.69,52,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1214463323716088338,Paris 3e - Le Marais,Entire home/apt,1,4,401.5,,4.63,38,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1216669310814040645,Paris 3e - Le Marais,Entire home/apt,1,4,410.0,,4.39,66,1,0.68,Inside Airbnb Paris 2026-09-16
+IA-1221636783072565797,Paris 3e - Le Marais,Entire home/apt,1,4,237.0,,4.66,62,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1198611946155285307,Paris 3e - Le Marais,Entire home/apt,1,2,297.0,,4.82,11,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1228065327909797559,Paris 3e - Le Marais,Entire home/apt,1,3,303.67,,5.0,18,3,0.4,Inside Airbnb Paris 2026-09-16
+IA-1228182558548623964,Paris 3e - Le Marais,Entire home/apt,1,4,218.5,,4.84,73,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1228339153711484923,Paris 3e - Le Marais,Entire home/apt,1,1,199.83,,3.67,3,6,0.07,Inside Airbnb Paris 2026-09-16
+IA-1229774971490665840,Paris 3e - Le Marais,Entire home/apt,1,4,200.62,,4.82,45,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1200054153117059987,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,236.75,,4.7,30,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-1230409275439286540,Paris 4e - Hotel-de-Ville,Entire home/apt,1,1,180.0,,5.0,22,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1202776332152008403,Paris 3e - Le Marais,Entire home/apt,1,2,409.33,,4.4,5,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-1234726759736492531,Paris 3e - Le Marais,Entire home/apt,1,4,142.0,,4.36,39,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1236754375824091536,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,233.0,,4.77,13,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1238536377689263031,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,181.0,,4.2,25,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1241828433154906925,Paris 3e - Le Marais,Entire home/apt,1,2,250.0,,4.75,85,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1284836280261803560,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,428.0,,4.8,76,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1285404017698614841,Paris 3e - Le Marais,Entire home/apt,1,2,227.0,,4.7,74,2,0.65,Inside Airbnb Paris 2026-09-16
+IA-1244738873626968337,Paris 3e - Le Marais,Entire home/apt,1,4,300.0,,4.77,98,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1288362622439201775,Paris 3e - Le Marais,Entire home/apt,1,5,290.0,,4.83,35,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-1247165439164182095,Paris 3e - Le Marais,Entire home/apt,1,2,221.5,,4.88,26,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1247586160737996294,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,194.0,,4.89,18,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1289141834474212525,Paris 3e - Le Marais,Entire home/apt,1,4,464.0,,5.0,39,4,0.37,Inside Airbnb Paris 2026-09-16
+IA-1247911279474743642,Paris 3e - Le Marais,Entire home/apt,1,2,206.0,,4.65,34,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-1247913519382788655,Paris 3e - Le Marais,Entire home/apt,1,2,221.0,,4.81,16,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1290552014124996115,Paris 4e - Hotel-de-Ville,Entire home/apt,1,6,354.0,,4.68,73,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1252203897490010601,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,250.85,,4.55,55,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-1256248059427652059,Paris 3e - Le Marais,Entire home/apt,1,4,152.0,,4.33,61,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1258451227260631775,Paris 3e - Le Marais,Entire home/apt,1,2,548.0,,5.0,19,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1297269383149071088,Paris 3e - Le Marais,Entire home/apt,1,2,176.59,,4.74,96,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1297930909552680910,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,601.59,,4.6,10,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1299067419794916748,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,314.0,,4.82,83,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1299192089001307706,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,358.0,,4.72,79,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1300073414481221576,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,314.0,,4.92,89,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1266698794367788140,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,173.8,,4.91,11,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-1267390015812174773,Paris 3e - Le Marais,Entire home/apt,1,4,506.33,,5.0,31,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-1268717124484424636,Paris 3e - Le Marais,Entire home/apt,1,2,296.25,,4.8,44,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-1308056466778932218,Paris 3e - Le Marais,Entire home/apt,1,2,250.0,,4.88,8,6,0.07,Inside Airbnb Paris 2026-09-16
+IA-1308129641853537352,Paris 3e - Le Marais,Entire home/apt,1,2,369.0,,4.9,58,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1308613817053691796,Paris 3e - Le Marais,Entire home/apt,1,4,253.0,,4.8,79,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1309298439875660987,Paris 3e - Le Marais,Entire home/apt,1,4,353.0,,4.62,55,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1271757342354291810,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,185.0,,4.78,27,2,0.43,Inside Airbnb Paris 2026-09-16
+IA-1278141503015426315,Paris 3e - Le Marais,Entire home/apt,1,3,333.0,,4.41,22,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-1314228784331867370,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,212.93,,4.87,149,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1314432155366573670,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,178.62,,4.97,34,5,0.6,Inside Airbnb Paris 2026-09-16
+IA-1281909612273388674,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,557.0,,4.89,28,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1346318633874880600,Paris 3e - Le Marais,Entire home/apt,1,4,184.0,,4.43,69,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1346495352630503383,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,361.67,,4.73,78,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1346986275510937326,Paris 3e - Le Marais,Entire home/apt,1,2,224.0,,4.81,32,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1347935534098336538,Paris 3e - Le Marais,Entire home/apt,1,2,242.5,,4.9,21,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1318265842410011426,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,406.67,,4.84,96,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1349115222837176196,Paris 3e - Le Marais,Entire home/apt,1,4,375.0,,4.55,29,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-1320103026055931252,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,263.0,,4.61,31,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1320259402281938367,Paris 3e - Le Marais,Entire home/apt,1,2,155.0,,4.65,85,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1354276002092137444,Paris 3e - Le Marais,Entire home/apt,1,2,330.0,,4.61,72,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1325256909142019682,Paris 3e - Le Marais,Entire home/apt,1,3,192.5,,4.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1355642167589049590,Paris 3e - Le Marais,Entire home/apt,1,4,210.0,,4.35,26,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1325868184072234830,Paris 3e - Le Marais,Entire home/apt,1,2,213.5,,4.93,15,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-1356352388390360237,Paris 3e - Le Marais,Entire home/apt,1,2,646.0,,4.93,14,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1356519641095879314,Paris 3e - Le Marais,Entire home/apt,1,4,291.67,,4.78,40,2,0.51,Inside Airbnb Paris 2026-09-16
+IA-1358096736053301299,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,314.0,,4.72,32,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1358602372467585718,Paris 3e - Le Marais,Entire home/apt,1,6,431.67,,4.88,34,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1361649263685131769,Paris 3e - Le Marais,Entire home/apt,1,2,263.25,,5.0,15,4,0.28,Inside Airbnb Paris 2026-09-16
+IA-1363105002516987040,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,379.0,,5.0,42,2,0.68,Inside Airbnb Paris 2026-09-16
+IA-1331722000922381277,Paris 3e - Le Marais,Entire home/apt,1,3,354.0,,4.91,55,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1333248478541800828,Paris 3e - Le Marais,Entire home/apt,1,4,340.0,,4.7,50,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1365377434909788528,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,567.0,,4.96,25,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1333900306088560578,Paris 3e - Le Marais,Entire home/apt,1,4,230.5,,4.78,45,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1367408172695930746,Paris 3e - Le Marais,Entire home/apt,1,3,235.0,,5.0,2,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1367952986091795215,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,490.0,,4.9,109,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1335390780162258519,Paris 3e - Le Marais,Entire home/apt,1,2,283.0,,4.73,11,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1368614073820103362,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,225.0,,4.95,21,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1337043718222689202,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,175.0,,5.0,7,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1370210683952031779,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,267.0,,4.63,41,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1338360084345767179,Paris 3e - Le Marais,Entire home/apt,1,4,110.69,,4.82,39,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1370962117491857230,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,685.0,,4.93,29,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-1341336074841376746,Paris 3e - Le Marais,Entire home/apt,1,3,185.0,,4.84,103,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1374380847798266726,Paris 3e - Le Marais,Entire home/apt,1,2,161.0,,4.64,87,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1374511035151280802,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,609.67,,4.96,25,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-1374515392450783499,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,521.8,,4.97,30,1,0.63,Inside Airbnb Paris 2026-09-16
+IA-1374661993374127959,Paris 3e - Le Marais,Entire home/apt,1,4,297.0,,4.57,30,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-1375230970558335043,Paris 3e - Le Marais,Entire home/apt,1,4,308.0,,4.5,18,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1343365841307440728,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,182.5,,4.43,23,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-1344928044594414316,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,411.67,,4.64,45,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1378910388697592850,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,245.5,,4.8,66,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1345626859167913627,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,279.0,,4.54,28,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1379158466175922404,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,185.0,,4.91,45,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1381230488880761047,Paris 3e - Le Marais,Entire home/apt,1,3,283.0,,5.0,4,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1383425433956841501,Paris 3e - Le Marais,Entire home/apt,1,4,251.33,,4.88,17,3,0.34,Inside Airbnb Paris 2026-09-16
+IA-1384670569835225598,Paris 3e - Le Marais,Entire home/apt,1,4,331.35,,4.56,39,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-1384712855812698333,Paris 3e - Le Marais,Entire home/apt,1,4,390.75,,4.69,26,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-1384718819659061600,Paris 3e - Le Marais,Entire home/apt,1,4,370.95,,4.65,23,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1384726578824578243,Paris 3e - Le Marais,Entire home/apt,1,4,363.3,,4.71,35,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1384765423133417571,Paris 3e - Le Marais,Entire home/apt,1,4,435.3,,4.68,50,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1384772972846282641,Paris 3e - Le Marais,Entire home/apt,1,4,296.4,,4.45,64,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1384787072049831236,Paris 3e - Le Marais,Entire home/apt,1,2,256.0,,4.79,24,1,0.65,Inside Airbnb Paris 2026-09-16
+IA-1415988782009579253,Paris 3e - Le Marais,Entire home/apt,1,2,225.0,,4.93,15,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1385365328985790786,Paris 3e - Le Marais,Entire home/apt,1,4,309.9,,4.36,11,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1385372748252518410,Paris 3e - Le Marais,Entire home/apt,1,4,395.5,,4.7,20,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1385379014289236496,Paris 3e - Le Marais,Entire home/apt,1,4,435.0,,4.71,21,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1385387463087298571,Paris 3e - Le Marais,Entire home/apt,1,4,364.0,,4.1,10,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1385407994540152877,Paris 3e - Le Marais,Entire home/apt,1,4,287.4,,4.58,43,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1416540387720613148,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,207.0,,5.0,26,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-1386274564290837368,Paris 3e - Le Marais,Entire home/apt,1,3,455.0,,4.82,22,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1420825165826684066,Paris 3e - Le Marais,Entire home/apt,1,3,224.0,,4.34,64,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1387650190421471014,Paris 3e - Le Marais,Entire home/apt,1,3,276.92,,4.75,12,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1388455874620189809,Paris 3e - Le Marais,Entire home/apt,1,4,399.0,,4.93,83,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1389654910193755289,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,248.67,,4.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1390477765762067193,Paris 3e - Le Marais,Entire home/apt,1,4,327.9,,4.75,69,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1391193683530043130,Paris 3e - Le Marais,Entire home/apt,1,2,232.0,,4.69,32,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1391308175122945013,Paris 3e - Le Marais,Entire home/apt,1,4,357.0,,4.65,48,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-1423948512790478551,Paris 3e - Le Marais,Entire home/apt,1,3,734.0,,4.84,19,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1424511649317987209,Paris 3e - Le Marais,Entire home/apt,1,3,298.5,,4.64,50,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1425290271322442286,Paris 3e - Le Marais,Entire home/apt,1,4,582.0,,4.78,37,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1427273446517192935,Paris 3e - Le Marais,Entire home/apt,1,3,227.0,,4.69,51,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-1396289574242992170,Paris 3e - Le Marais,Entire home/apt,1,4,363.0,,4.51,37,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1429651748889200147,Paris 3e - Le Marais,Entire home/apt,1,2,201.93,,4.94,17,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-1398685025719754118,Paris 3e - Le Marais,Entire home/apt,1,2,281.43,,5.0,10,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1398714488253579765,Paris 3e - Le Marais,Entire home/apt,1,3,197.79,,4.75,63,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1399125101647789222,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,228.93,,4.07,14,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1430232898258284015,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,250.75,,4.89,37,4,0.7,Inside Airbnb Paris 2026-09-16
+IA-1399369061773507714,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,140.0,,4.81,16,6,0.33,Inside Airbnb Paris 2026-09-16
+IA-1430939006569109197,Paris 3e - Le Marais,Entire home/apt,1,4,216.0,,4.71,100,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1399971847670323314,Paris 3e - Le Marais,Entire home/apt,1,2,219.0,,4.28,25,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-1399996221661508236,Paris 3e - Le Marais,Entire home/apt,1,2,270.0,,4.63,27,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-1401404257712317683,Paris 3e - Le Marais,Entire home/apt,1,2,191.08,,4.48,29,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-1432594755648232016,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,365.0,,4.69,13,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1433397782671227313,Paris 3e - Le Marais,Entire home/apt,1,2,220.0,,4.97,29,2,0.6,Inside Airbnb Paris 2026-09-16
+IA-1404227021877627868,Paris 3e - Le Marais,Entire home/apt,1,4,415.0,,4.8,15,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1435494068557083974,Paris 3e - Le Marais,Entire home/apt,1,2,525.0,,4.89,19,2,0.48,Inside Airbnb Paris 2026-09-16
+IA-1405731527546351546,Paris 3e - Le Marais,Entire home/apt,1,2,237.0,,4.94,64,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1436191238938163615,Paris 3e - Le Marais,Entire home/apt,1,4,278.0,,4.61,31,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1407021277609570035,Paris 3e - Le Marais,Entire home/apt,1,3,212.67,,4.92,13,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-1411673452564248056,Paris 3e - Le Marais,Entire home/apt,1,4,260.0,,4.94,17,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1412193574784434543,Paris 3e - Le Marais,Entire home/apt,1,2,148.0,,4.63,49,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1439856785942644275,Paris 3e - Le Marais,Entire home/apt,1,2,188.33,,4.5,18,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-1439872974878504897,Paris 3e - Le Marais,Entire home/apt,1,4,339.0,,4.8,82,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1412999882186308007,Paris 3e - Le Marais,Entire home/apt,1,4,353.75,,5.0,6,4,0.08,Inside Airbnb Paris 2026-09-16
+IA-1440431424972028244,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,633.0,,4.8,20,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-1414294511241969696,Paris 3e - Le Marais,Entire home/apt,1,2,262.85,,4.89,19,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1441246009686140031,Paris 3e - Le Marais,Entire home/apt,1,4,258.9,,4.74,34,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1443298581767280864,Paris 3e - Le Marais,Entire home/apt,1,3,108.43,,5.0,9,5,0.12,Inside Airbnb Paris 2026-09-16
+IA-1419870619764925380,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,269.9,,4.88,16,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1444959215482634020,Paris 3e - Le Marais,Entire home/apt,1,4,346.0,,4.75,4,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1446153640870470531,Paris 3e - Le Marais,Entire home/apt,1,4,154.5,,4.63,67,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1446239141652461212,Paris 3e - Le Marais,Entire home/apt,1,4,237.0,,4.96,28,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1446400163983308062,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,354.0,,4.83,42,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1470596937514537934,Paris 3e - Le Marais,Entire home/apt,1,2,222.0,,4.54,90,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1471140445179930376,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,211.0,,4.63,16,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-1449848739128780741,Paris 3e - Le Marais,Entire home/apt,1,2,172.0,,4.87,23,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-1473128308619391413,Paris 3e - Le Marais,Entire home/apt,1,4,186.0,,4.59,63,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1474823332291967325,Paris 3e - Le Marais,Entire home/apt,1,2,555.0,,5.0,8,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1450974765794069576,Paris 3e - Le Marais,Entire home/apt,1,4,329.5,,4.7,44,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1475444091428252799,Paris 3e - Le Marais,Entire home/apt,1,4,626.0,,4.63,35,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1476223622580622637,Paris 3e - Le Marais,Entire home/apt,1,2,130.0,,4.65,72,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1452318836566087504,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,242.0,,4.77,30,1,0.68,Inside Airbnb Paris 2026-09-16
+IA-1452872620662106983,Paris 3e - Le Marais,Entire home/apt,1,2,315.0,,4.85,47,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1477339687045252714,Paris 3e - Le Marais,Entire home/apt,1,2,285.5,,4.77,22,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-1479826280861322783,Paris 3e - Le Marais,Entire home/apt,1,2,310.92,,4.95,21,3,0.54,Inside Airbnb Paris 2026-09-16
+IA-1480270120680172595,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,431.5,,4.6,10,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1455644053820243413,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,261.9,,4.56,16,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1456591011345264265,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,136.83,,4.94,17,4,0.43,Inside Airbnb Paris 2026-09-16
+IA-1485453125455849616,Paris 3e - Le Marais,Entire home/apt,1,4,259.67,,4.63,52,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1457729414394517935,Paris 3e - Le Marais,Entire home/apt,1,2,351.0,,5.0,30,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1457876035801336448,Paris 3e - Le Marais,Entire home/apt,1,2,515.5,,4.92,13,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1457932357495198706,Paris 3e - Le Marais,Entire home/apt,1,4,140.8,,4.52,146,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1458113808099200693,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,148.25,,4.94,33,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1488352843889191140,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,553.0,,4.81,32,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1488621917250894917,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,615.17,,5.0,22,6,0.7,Inside Airbnb Paris 2026-09-16
+IA-1459283263424988178,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,479.5,,4.86,14,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-1491875408409541155,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,333.0,,4.8,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1460171543028898039,Paris 3e - Le Marais,Entire home/apt,1,4,377.0,,4.87,15,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-1492688977308013518,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,220.0,,5.0,17,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-1460836472526313610,Paris 3e - Le Marais,Entire home/apt,1,2,362.0,,4.92,13,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1460844091630977179,Paris 3e - Le Marais,Entire home/apt,1,2,448.0,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1460860107558886724,Paris 3e - Le Marais,Entire home/apt,1,2,480.0,,5.0,3,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1460870708822924750,Paris 3e - Le Marais,Entire home/apt,1,2,444.0,,5.0,4,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1493413680253480596,Paris 3e - Le Marais,Entire home/apt,1,2,305.0,,4.69,13,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-1461538667443593225,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,409.0,,4.8,15,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1495540367203926220,Paris 3e - Le Marais,Entire home/apt,1,2,213.5,,4.0,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1462232405192107183,Paris 3e - Le Marais,Entire home/apt,1,2,256.8,,1.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1462584481989379407,Paris 3e - Le Marais,Entire home/apt,1,4,201.0,,4.85,33,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1497181762894864318,Paris 3e - Le Marais,Entire home/apt,1,4,298.63,,4.92,37,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1466686550639333706,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,225.5,,4.73,22,2,0.57,Inside Airbnb Paris 2026-09-16
+IA-1500586573084044228,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,200.0,,4.56,32,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1467201895545033058,Paris 3e - Le Marais,Entire home/apt,1,2,416.0,,4.91,11,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1500805246544122223,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,400.4,,4.83,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1467540302903019099,Paris 3e - Le Marais,Entire home/apt,1,2,329.67,,5.0,11,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-1467549888629377389,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,324.5,,4.86,7,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-1502108771915607958,Paris 3e - Le Marais,Entire home/apt,1,2,240.0,,4.91,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1503478339792803475,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,148.0,,4.85,27,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1506313505983171657,Paris 3e - Le Marais,Entire home/apt,1,3,473.33,,5.0,1,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1506341529304541001,Paris 3e - Le Marais,Entire home/apt,1,5,249.5,,4.25,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1506449024765619373,Paris 3e - Le Marais,Entire home/apt,1,4,499.5,,4.96,23,2,0.65,Inside Airbnb Paris 2026-09-16
+IA-1541316953190009111,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,222.4,,4.75,8,4,0.23,Inside Airbnb Paris 2026-09-16
+IA-1507257147207651479,Paris 4e - Hotel-de-Ville,Entire home/apt,1,6,328.0,,4.68,22,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1541997771828580411,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,256.0,,4.83,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1508218903069711564,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,224.0,,4.33,3,23,0.38,Inside Airbnb Paris 2026-09-16
+IA-1542594286878475729,Paris 3e - Le Marais,Entire home/apt,1,4,371.5,,4.93,14,2,0.4,Inside Airbnb Paris 2026-09-16
+IA-1543386648345532675,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,259.35,,4.23,26,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1544162506349341922,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,337.0,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1512255092312594600,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,229.35,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1544947836849157620,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,320.0,,4.5,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1512260093834812604,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,305.67,,4.53,15,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-1512288321105427257,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,333.5,,3.9,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1545766627140276169,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,208.67,,4.71,7,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-1513055278701144049,Paris 3e - Le Marais,Entire home/apt,1,4,499.67,,4.89,28,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1513760019502089461,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,320.0,,4.71,7,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-1515740834800789014,Paris 3e - Le Marais,Entire home/apt,1,4,199.85,,4.57,21,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-1547163010114142210,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,246.0,,5.0,9,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1515897498659257619,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,217.0,,4.3,37,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1515899458122603110,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,352.0,,4.79,39,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1547602295751948093,Paris 3e - Le Marais,Entire home/apt,1,2,278.33,,4.5,2,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1516962203460111069,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,256.33,,4.77,13,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-1548545939210023634,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,460.0,,4.88,34,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1517448597345089627,Paris 3e - Le Marais,Entire home/apt,1,4,399.67,,3.67,3,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-1548572047972938208,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,684.0,,4.97,36,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1548580267231970493,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,553.0,,4.94,33,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1549140477035290659,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,398.0,,5.0,9,4,0.26,Inside Airbnb Paris 2026-09-16
+IA-1551070394374906430,Paris 3e - Le Marais,Entire home/apt,1,4,168.0,,4.57,58,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1521179403136334182,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,127.0,,4.39,76,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1551481476174967585,Paris 3e - Le Marais,Entire home/apt,1,2,333.0,,4.71,7,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-1552254541451382885,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,355.33,,5.0,14,3,0.4,Inside Airbnb Paris 2026-09-16
+IA-1523062246150657486,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,333.98,,4.67,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1552901975264317413,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,178.0,,4.77,47,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1553156252903465349,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,220.43,,5.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1553695664310264229,Paris 3e - Le Marais,Entire home/apt,1,4,398.0,,4.85,20,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1525409669812928966,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,142.0,,4.0,1,4,0.03,Inside Airbnb Paris 2026-09-16
+IA-1526811857225829132,Paris 3e - Le Marais,Entire home/apt,1,2,540.0,,4.78,9,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1556508670443567800,Paris 3e - Le Marais,Entire home/apt,1,4,230.0,,4.68,28,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1527410079859793599,Paris 3e - Le Marais,Entire home/apt,1,2,215.0,,4.73,11,4,0.31,Inside Airbnb Paris 2026-09-16
+IA-1557264582347747448,Paris 3e - Le Marais,Entire home/apt,1,4,178.0,,4.68,40,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1528272998439525435,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,378.67,,5.0,38,3,0.7,Inside Airbnb Paris 2026-09-16
+IA-1557851223491106400,Paris 3e - Le Marais,Entire home/apt,1,4,215.0,,4.07,15,1,0.43,Inside Airbnb Paris 2026-09-16
+IA-1531163113695272569,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,346.15,,4.93,41,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1561507034833919837,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,292.5,,4.14,7,2,0.2,Inside Airbnb Paris 2026-09-16
+IA-1533521097627898736,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,192.0,,4.55,29,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1533521466073079726,Paris 3e - Le Marais,Entire home/apt,1,2,320.0,,4.52,63,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1533768645181988262,Paris 3e - Le Marais,Entire home/apt,1,5,312.0,,4.38,42,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1562336534006072194,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,415.67,,5.0,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1562552946813351605,Paris 3e - Le Marais,Entire home/apt,1,2,298.0,,4.83,24,2,0.68,Inside Airbnb Paris 2026-09-16
+IA-1534843379419029499,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,223.0,,4.75,16,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-1539003796867220969,Paris 3e - Le Marais,Entire home/apt,1,4,330.5,,4.9,10,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1591956547189269296,Paris 3e - Le Marais,Entire home/apt,1,2,293.0,,4.89,19,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-1592330134505023702,Paris 3e - Le Marais,Entire home/apt,1,4,207.51,,4.44,39,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1592600760760260097,Paris 3e - Le Marais,Entire home/apt,1,6,455.01,,4.77,22,1,0.63,Inside Airbnb Paris 2026-09-16
+IA-1597088468192485342,Paris 3e - Le Marais,Entire home/apt,1,4,259.0,,4.67,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1597089357954935052,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,225.0,,4.9,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1597303577741305448,Paris 3e - Le Marais,Entire home/apt,1,4,283.0,,4.48,23,2,0.65,Inside Airbnb Paris 2026-09-16
+IA-1597904901981682388,Paris 3e - Le Marais,Entire home/apt,1,2,202.0,,4.5,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1598450995350130933,Paris 3e - Le Marais,Entire home/apt,1,2,226.0,,4.5,8,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-1598508560325514432,Paris 3e - Le Marais,Entire home/apt,1,2,430.0,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1598619871076056532,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,180.0,,5.0,8,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1598745703942928065,Paris 3e - Le Marais,Entire home/apt,1,2,251.33,,5.0,5,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1571654875497575258,Paris 3e - Le Marais,Entire home/apt,1,4,213.67,,4.47,19,2,0.54,Inside Airbnb Paris 2026-09-16
+IA-1599882994509705944,Paris 3e - Le Marais,Entire home/apt,1,6,333.0,,3.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1599962930420525503,Paris 3e - Le Marais,Entire home/apt,1,4,565.0,,4.82,28,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1573878758914912585,Paris 3e - Le Marais,Entire home/apt,1,4,767.0,,4.78,27,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1602093157074278531,Paris 3e - Le Marais,Entire home/apt,1,4,249.33,,4.25,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1574033703710946850,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,152.33,,4.5,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1603457614899735316,Paris 3e - Le Marais,Entire home/apt,1,2,218.0,,4.75,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1576130818118650090,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,162.0,,4.0,12,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1604252715630455730,Paris 3e - Le Marais,Entire home/apt,1,4,223.0,,4.64,11,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1604557310717483333,Paris 4e - Hotel-de-Ville,Entire home/apt,1,5,341.0,,4.63,8,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1577514074522270974,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,280.35,,4.77,26,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1577520288156216596,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,345.0,,4.84,31,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1577522306566735157,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,396.1,,4.9,31,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1605069338701120967,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,185.0,,5.0,12,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1605070835200576939,Paris 3e - Le Marais,Entire home/apt,1,2,152.33,,3.0,1,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1578149676625453351,Paris 3e - Le Marais,Entire home/apt,1,4,305.0,,4.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1578941168069798593,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,201.0,,4.47,38,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1579761682666474307,Paris 3e - Le Marais,Entire home/apt,1,4,252.0,,4.0,7,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1579793289070758728,Paris 3e - Le Marais,Entire home/apt,1,4,277.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1608639871661092049,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,295.0,,4.4,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1583303438985815947,Paris 3e - Le Marais,Entire home/apt,1,2,268.5,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1612554145139223752,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,271.83,,4.76,34,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1613445943783078510,Paris 3e - Le Marais,Entire home/apt,1,2,259.58,,4.8,20,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1585679893647221597,Paris 3e - Le Marais,Entire home/apt,1,2,191.0,,4.92,37,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1615390935453402999,Paris 3e - Le Marais,Entire home/apt,1,3,243.12,,4.38,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1589819180858265587,Paris 3e - Le Marais,Entire home/apt,1,4,292.5,,4.75,12,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1617271013573496530,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,196.0,,4.5,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1617504965901803299,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,266.0,,4.78,27,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1591185442862319680,Paris 3e - Le Marais,Entire home/apt,1,2,125.3,,4.88,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1595985653867794629,Paris 3e - Le Marais,Entire home/apt,1,4,223.0,,4.88,40,2,0.7,Inside Airbnb Paris 2026-09-16
+IA-1596463665073086391,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,166.4,,4.7,10,5,0.28,Inside Airbnb Paris 2026-09-16
+IA-1620161378087952309,Paris 3e - Le Marais,Entire home/apt,1,4,356.0,,4.86,7,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1620172753185709772,Paris 3e - Le Marais,Entire home/apt,1,4,516.35,,4.77,30,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1621004735120521682,Paris 3e - Le Marais,Entire home/apt,1,2,239.57,,4.33,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1650638222673067175,Paris 3e - Le Marais,Entire home/apt,1,3,217.0,,4.83,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1650656415455823157,Paris 3e - Le Marais,Entire home/apt,1,2,251.5,,4.75,12,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1622480071789010024,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,328.0,,4.89,19,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-1623134386602938920,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,336.0,,4.84,37,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1623265311691513966,Paris 3e - Le Marais,Entire home/apt,1,3,263.5,,5.0,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1654993517355305291,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,223.5,,4.11,9,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1655966959623311754,Paris 3e - Le Marais,Entire home/apt,1,2,214.75,,3.33,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1627587971770557812,Paris 3e - Le Marais,Entire home/apt,1,2,141.0,,5.0,41,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1627674620679648773,Paris 3e - Le Marais,Entire home/apt,1,2,170.0,,4.96,28,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1627806394566065165,Paris 3e - Le Marais,Entire home/apt,1,2,120.0,,4.05,19,1,0.54,Inside Airbnb Paris 2026-09-16
+IA-1628112264348407109,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,147.0,,4.57,14,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1656583443546339338,Paris 3e - Le Marais,Entire home/apt,1,2,447.34,,4.96,24,1,0.68,Inside Airbnb Paris 2026-09-16
+IA-1628281813173991640,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,248.5,,4.48,21,2,0.6,Inside Airbnb Paris 2026-09-16
+IA-1628356467690627551,Paris 3e - Le Marais,Entire home/apt,1,4,226.0,,3.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1657412314917044788,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,394.42,,5.0,1,24,0.13,Inside Airbnb Paris 2026-09-16
+IA-1628725747993933987,Paris 3e - Le Marais,Entire home/apt,1,3,174.4,,5.0,6,5,0.17,Inside Airbnb Paris 2026-09-16
+IA-1628890077997332415,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,354.0,,5.0,26,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1658043915489492476,Paris 3e - Le Marais,Entire home/apt,1,2,325.33,,5.0,9,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-1628998495531256466,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,339.0,,4.86,35,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1629023777436651807,Paris 3e - Le Marais,Entire home/apt,1,4,421.0,,4.5,20,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1629606593202455728,Paris 3e - Le Marais,Entire home/apt,1,2,145.67,,4.75,4,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-1629775054245100120,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,240.0,,5.0,12,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1630341850290729196,Paris 3e - Le Marais,Entire home/apt,1,4,302.6,,4.92,38,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1631771615522648646,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,264.4,,4.83,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1631792477405023674,Paris 3e - Le Marais,Entire home/apt,1,2,117.67,,4.9,10,3,0.28,Inside Airbnb Paris 2026-09-16
+IA-1631866180807821671,Paris 3e - Le Marais,Entire home/apt,1,1,145.0,,4.5,6,4,0.17,Inside Airbnb Paris 2026-09-16
+IA-1632583265034679797,Paris 3e - Le Marais,Entire home/apt,1,4,176.15,,4.54,24,2,0.68,Inside Airbnb Paris 2026-09-16
+IA-1662350262861139125,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,300.0,,5.0,1,4,0.03,Inside Airbnb Paris 2026-09-16
+IA-1635348147674439035,Paris 3e - Le Marais,Entire home/apt,1,4,247.0,,4.83,18,5,0.51,Inside Airbnb Paris 2026-09-16
+IA-1635496059638130395,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,284.5,,5.0,11,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1635576475356352219,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,164.0,,4.44,18,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-1635743312275731453,Paris 3e - Le Marais,Entire home/apt,1,2,309.25,,4.33,3,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-1636321435415807298,Paris 3e - Le Marais,Entire home/apt,1,4,344.5,,4.85,46,1,0.7,Inside Airbnb Paris 2026-09-16
+IA-1663819247490091178,Paris 3e - Le Marais,Entire home/apt,1,4,296.0,,5.0,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1664755071737680089,Paris 3e - Le Marais,Entire home/apt,1,2,340.0,,5.0,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1638442916539806339,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,212.0,,3.81,16,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-1638572243568473182,Paris 3e - Le Marais,Entire home/apt,1,4,305.0,,4.67,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1665126643487913919,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,209.33,,4.89,9,2,0.26,Inside Airbnb Paris 2026-09-16
+IA-1665181879654131604,Paris 3e - Le Marais,Entire home/apt,1,2,143.0,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1665241558636564478,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,212.33,,3.67,3,3,0.08,Inside Airbnb Paris 2026-09-16
+IA-1639962021739602948,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,200.0,,4.41,17,1,0.48,Inside Airbnb Paris 2026-09-16
+IA-1640713106857789118,Paris 3e - Le Marais,Entire home/apt,1,2,141.87,,5.0,2,15,0.16,Inside Airbnb Paris 2026-09-16
+IA-1667668832174873031,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,135.0,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1668256493407096899,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,628.0,,4.94,18,1,0.51,Inside Airbnb Paris 2026-09-16
+IA-1642940829506220217,Paris 3e - Le Marais,Entire home/apt,1,2,342.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1668916417777853054,Paris 3e - Le Marais,Entire home/apt,1,4,230.0,,5.0,13,1,0.37,Inside Airbnb Paris 2026-09-16
+IA-1643568025447362171,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,216.67,,4.89,9,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-1669605794484495746,Paris 3e - Le Marais,Entire home/apt,1,4,183.0,,4.82,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1670248404552580049,Paris 3e - Le Marais,Entire home/apt,1,2,105.0,,4.6,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1644917697946449385,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,399.67,,4.5,14,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1670503934077063825,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,424.5,,4.83,12,2,0.34,Inside Airbnb Paris 2026-09-16
+IA-1645049484230064088,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,359.5,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1671006913918232424,Paris 3e - Le Marais,Entire home/apt,1,2,169.15,,5.0,2,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1671199380467135723,Paris 3e - Le Marais,Entire home/apt,1,2,217.5,,3.67,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1645733746933151700,Paris 3e - Le Marais,Entire home/apt,1,2,242.0,,5.0,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1647220523882725142,Paris 3e - Le Marais,Entire home/apt,1,4,371.0,,4.94,16,1,0.45,Inside Airbnb Paris 2026-09-16
+IA-1647706058854522578,Paris 3e - Le Marais,Entire home/apt,1,2,160.33,,4.4,10,2,0.28,Inside Airbnb Paris 2026-09-16
+IA-1647966341915837533,Paris 3e - Le Marais,Entire home/apt,1,4,384.5,,4.92,13,2,0.37,Inside Airbnb Paris 2026-09-16
+IA-1673261077655053055,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,155.0,,4.5,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1649291967834536869,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,298.55,,4.73,22,2,0.63,Inside Airbnb Paris 2026-09-16
+IA-1649323665858097924,Paris 3e - Le Marais,Entire home/apt,1,2,154.0,,5.0,6,3,0.17,Inside Airbnb Paris 2026-09-16
+IA-1673784077680656009,Paris 3e - Le Marais,Entire home/apt,1,4,370.0,,4.0,5,2,0.14,Inside Airbnb Paris 2026-09-16
+IA-1673876391661925464,Paris 3e - Le Marais,Entire home/apt,1,4,246.5,,4.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1649993973572313617,Paris 3e - Le Marais,Entire home/apt,1,3,398.43,,4.38,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1674482416680371678,Paris 3e - Le Marais,Entire home/apt,1,2,113.0,,4.25,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1674533042777112068,Paris 3e - Le Marais,Entire home/apt,1,2,172.67,,5.0,1,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1676170115889506633,Paris 3e - Le Marais,Entire home/apt,1,4,476.4,,5.0,9,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1698424380068810993,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,357.0,,4.92,12,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1677042968846828692,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,231.0,,4.79,14,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1698815338803555976,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,462.5,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1677571205555328795,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,205.33,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1699129855415035474,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,307.33,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1677676134011192517,Paris 3e - Le Marais,Entire home/apt,1,4,659.0,,5.0,14,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1677752596328936906,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,277.75,,5.0,3,4,0.08,Inside Airbnb Paris 2026-09-16
+IA-1678165910551890893,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,329.5,,4.75,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1678295844268889275,Paris 3e - Le Marais,Entire home/apt,1,4,270.5,,4.25,8,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1678474027712513683,Paris 3e - Le Marais,Entire home/apt,1,4,623.08,,5.0,14,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1678855913455546375,Paris 3e - Le Marais,Entire home/apt,1,2,292.67,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1701681333398674825,Paris 3e - Le Marais,Entire home/apt,1,4,220.0,,4.71,21,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-1678914107080477351,Paris 3e - Le Marais,Entire home/apt,1,6,265.13,,4.76,21,1,0.6,Inside Airbnb Paris 2026-09-16
+IA-1678974450938991985,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,221.0,,5.0,5,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1703027499822390408,Paris 3e - Le Marais,Entire home/apt,1,2,330.4,,5.0,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1703042422738699528,Paris 3e - Le Marais,Entire home/apt,1,4,346.5,,4.63,16,2,0.45,Inside Airbnb Paris 2026-09-16
+IA-1679670327896424290,Paris 3e - Le Marais,Entire home/apt,1,3,286.67,,4.67,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1679869401511113794,Paris 3e - Le Marais,Entire home/apt,1,2,396.5,,5.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1680370095738014964,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,316.0,,4.0,2,10,0.11,Inside Airbnb Paris 2026-09-16
+IA-1703869687262595370,Paris 3e - Le Marais,Entire home/apt,1,4,284.5,,4.91,11,2,0.31,Inside Airbnb Paris 2026-09-16
+IA-1704257601434220992,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,302.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1704308750897055331,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,420.0,,5.0,5,3,0.14,Inside Airbnb Paris 2026-09-16
+IA-1704408183039470597,Paris 3e - Le Marais,Entire home/apt,1,4,321.4,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1705041114168282833,Paris 3e - Le Marais,Entire home/apt,1,4,420.0,,4.56,9,3,0.26,Inside Airbnb Paris 2026-09-16
+IA-1705044494829727305,Paris 3e - Le Marais,Entire home/apt,1,2,115.0,,4.27,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1705583387469517590,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,232.25,,4.89,9,4,0.26,Inside Airbnb Paris 2026-09-16
+IA-1706377973542124252,Paris 3e - Le Marais,Entire home/apt,1,2,349.0,,5.0,8,3,0.23,Inside Airbnb Paris 2026-09-16
+IA-1706780869413042397,Paris 3e - Le Marais,Entire home/apt,1,2,243.5,,4.0,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1707976109907267322,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,184.0,,5.0,1,4,0.03,Inside Airbnb Paris 2026-09-16
+IA-1685499823466725664,Paris 3e - Le Marais,Entire home/apt,1,3,273.5,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1708029072858164602,Paris 3e - Le Marais,Entire home/apt,1,2,280.16,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1708063980211418236,Paris 3e - Le Marais,Entire home/apt,1,3,195.67,,5.0,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1685757795401091694,Paris 3e - Le Marais,Entire home/apt,1,2,307.0,,4.8,5,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-1686141276681844456,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,382.0,,4.9,20,1,0.57,Inside Airbnb Paris 2026-09-16
+IA-1686204350220973719,Paris 3e - Le Marais,Entire home/apt,1,4,398.0,,4.45,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1708830638862966105,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,131.5,,5.0,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1709295165051288051,Paris 3e - Le Marais,Entire home/apt,1,6,361.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1709347846527488168,Paris 3e - Le Marais,Entire home/apt,1,2,172.67,,4.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1688407916905969032,Paris 3e - Le Marais,Entire home/apt,1,6,295.0,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1688489688911778911,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,255.0,,5.0,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1710144582463636393,Paris 3e - Le Marais,Entire home/apt,1,4,267.0,,4.67,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1710265151358511811,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,388.0,,5.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1689035240430637953,Paris 3e - Le Marais,Entire home/apt,1,4,588.0,,4.75,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1689144236393962564,Paris 3e - Le Marais,Entire home/apt,1,3,324.5,,5.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1711549562747452577,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,148.5,,4.75,8,2,0.23,Inside Airbnb Paris 2026-09-16
+IA-1690531059981549676,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,261.0,,4.33,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1713151165505486775,Paris 3e - Le Marais,Entire home/apt,1,3,331.0,,5.0,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1713577311485501725,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,125.53,,4.25,8,1,0.23,Inside Airbnb Paris 2026-09-16
+IA-1691311765636056569,Paris 3e - Le Marais,Entire home/apt,1,4,328.33,,5.0,7,3,0.2,Inside Airbnb Paris 2026-09-16
+IA-1713877797903436270,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,241.0,,4.67,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1714500165540961637,Paris 3e - Le Marais,Entire home/apt,1,4,344.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1692709264857264431,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,143.5,,2.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1715734165978295573,Paris 3e - Le Marais,Entire home/apt,1,3,278.0,,4.71,7,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1694209648221003571,Paris 3e - Le Marais,Entire home/apt,1,4,278.0,,4.06,18,2,0.51,Inside Airbnb Paris 2026-09-16
+IA-1716015060050178153,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,162.0,,4.5,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1716513662319416090,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,440.65,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1695043942405092287,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,281.67,,4.17,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1695154293461907207,Paris 3e - Le Marais,Entire home/apt,1,2,120.0,,4.78,9,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1718016647870329560,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,236.5,,3.67,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1718926312424859907,Paris 3e - Le Marais,Entire home/apt,1,4,300.0,,5.0,14,1,0.4,Inside Airbnb Paris 2026-09-16
+IA-1699355100678065327,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,293.49,,5.0,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1719557173242052710,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,212.0,,4.6,5,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-1699869527502167328,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,255.5,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1719837480216177387,Paris 3e - Le Marais,Entire home/apt,1,2,118.0,,4.7,10,1,0.28,Inside Airbnb Paris 2026-09-16
+IA-1720162727940281873,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,202.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1700079074309962504,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,275.0,,5.0,12,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1700587856050787561,Paris 3e - Le Marais,Entire home/apt,1,2,290.0,,4.82,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1733526336009430705,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,150.0,,4.75,4,3,0.12,Inside Airbnb Paris 2026-09-16
+IA-1721058893014138519,Paris 3e - Le Marais,Entire home/apt,1,4,213.5,,4.5,4,2,0.12,Inside Airbnb Paris 2026-09-16
+IA-1733978701934130004,Paris 3e - Le Marais,Entire home/apt,1,4,517.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1721857187840784515,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,394.0,,5.0,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1724010646135870328,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,234.4,,4.0,2,5,0.06,Inside Airbnb Paris 2026-09-16
+IA-1736801979824962409,Paris 3e - Le Marais,Entire home/apt,1,2,225.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1724160435212541283,Paris 3e - Le Marais,Entire home/apt,1,2,357.5,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1737079381738413691,Paris 3e - Le Marais,Entire home/apt,1,2,135.0,,4.67,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1724765306634509405,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,232.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1737099576089459816,Paris 3e - Le Marais,Entire home/apt,1,3,174.0,,4.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1738388841449297727,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,322.0,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1738411741808008767,Paris 3e - Le Marais,Entire home/apt,1,2,167.27,,5.0,1,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1738997626873081695,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,265.0,,4.75,4,1,0.12,Inside Airbnb Paris 2026-09-16
+IA-1739148483899868366,Paris 3e - Le Marais,Entire home/apt,1,4,254.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1726129001720789455,Paris 3e - Le Marais,Entire home/apt,1,2,356.0,,4.78,9,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1726163829161831441,Paris 3e - Le Marais,Entire home/apt,1,4,284.0,,4.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1739242404511188717,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,205.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1726337975544325404,Paris 3e - Le Marais,Entire home/apt,1,4,358.0,,4.33,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1739684931790070428,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,290.5,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1739776799920750120,Paris 3e - Le Marais,Entire home/apt,1,4,216.0,,1.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1728291835117038772,Paris 3e - Le Marais,Entire home/apt,1,2,202.0,,4.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1740501092531321163,Paris 3e - Le Marais,Entire home/apt,1,2,280.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1740663057158917021,Paris 3e - Le Marais,Entire home/apt,1,2,164.0,,4.67,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1729686443151285482,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,326.0,,5.0,11,3,0.31,Inside Airbnb Paris 2026-09-16
+IA-1730360656238524125,Paris 3e - Le Marais,Entire home/apt,1,2,265.67,,3.33,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1730406464157739237,Paris 3e - Le Marais,Entire home/apt,1,2,223.67,,5.0,1,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1731053508303768955,Paris 3e - Le Marais,Entire home/apt,1,4,231.5,,3.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1731711833976189024,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,200.0,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1731828684039956717,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,323.0,,5.0,9,1,0.26,Inside Airbnb Paris 2026-09-16
+IA-1732630760893379783,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,231.0,,5.0,5,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-1733274517493778543,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,191.0,,4.92,12,1,0.34,Inside Airbnb Paris 2026-09-16
+IA-1733460281139840816,Paris 3e - Le Marais,Entire home/apt,1,3,281.0,,4.73,11,1,0.31,Inside Airbnb Paris 2026-09-16
+IA-1746312018047453399,Paris 3e - Le Marais,Entire home/apt,1,2,148.9,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1746320746385363930,Paris 3e - Le Marais,Entire home/apt,1,2,131.58,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1734889312747633459,Paris 3e - Le Marais,Entire home/apt,1,4,218.67,,3.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1746998386011503469,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,301.0,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1735411330067550357,Paris 3e - Le Marais,Entire home/apt,1,4,385.5,,4.83,6,1,0.17,Inside Airbnb Paris 2026-09-16
+IA-1747163625902076895,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,242.5,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1747310058590848197,Paris 3e - Le Marais,Entire home/apt,1,2,170.0,,5.0,7,1,0.2,Inside Airbnb Paris 2026-09-16
+IA-1747493412929491323,Paris 3e - Le Marais,Entire home/apt,1,4,379.67,,5.0,1,3,0.03,Inside Airbnb Paris 2026-09-16
+IA-1749445794705815154,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,222.0,,4.33,6,2,0.17,Inside Airbnb Paris 2026-09-16
+IA-1749953529491959317,Paris 4e - Hotel-de-Ville,Entire home/apt,1,3,255.33,,5.0,2,3,0.06,Inside Airbnb Paris 2026-09-16
+IA-1750020002375863127,Paris 3e - Le Marais,Entire home/apt,1,4,262.0,,5.0,5,1,0.14,Inside Airbnb Paris 2026-09-16
+IA-1751780083624261040,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,345.0,,3.5,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1752191840017483661,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,225.0,,5.0,3,2,0.08,Inside Airbnb Paris 2026-09-16
+IA-1752311917918190609,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,187.5,,1.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1755089471414571803,Paris 3e - Le Marais,Entire home/apt,1,4,359.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1756397685622104475,Paris 3e - Le Marais,Entire home/apt,1,4,336.0,,4.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1757385482497615554,Paris 3e - Le Marais,Entire home/apt,1,2,313.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1757385674914952745,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,188.0,,5.0,3,1,0.08,Inside Airbnb Paris 2026-09-16
+IA-1760918908301164024,Paris 3e - Le Marais,Entire home/apt,1,4,316.0,,4.5,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1763749800909145892,Paris 3e - Le Marais,Entire home/apt,1,1,164.0,,3.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1764560553196146037,Paris 3e - Le Marais,Entire home/apt,1,2,230.0,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1765184026574910826,Paris 3e - Le Marais,Entire home/apt,1,2,157.5,,5.0,2,2,0.06,Inside Airbnb Paris 2026-09-16
+IA-1766004410310501969,Paris 3e - Le Marais,Entire home/apt,1,5,544.5,,3.0,1,2,0.03,Inside Airbnb Paris 2026-09-16
+IA-1767264046455146804,Paris 3e - Le Marais,Entire home/apt,1,4,289.0,,4.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1767519640421094953,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,314.0,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1768154650557018047,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,230.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1769439937309172307,Paris 4e - Hotel-de-Ville,Entire home/apt,1,2,344.2,,5.0,2,1,0.06,Inside Airbnb Paris 2026-09-16
+IA-1769555869190746757,Paris 3e - Le Marais,Entire home/apt,1,4,306.0,,5.0,1,1,0.03,Inside Airbnb Paris 2026-09-16
+IA-1769585896477174181,Paris 4e - Hotel-de-Ville,Entire home/apt,1,4,273.59,,5.0,1,2,0.03,Inside Airbnb Paris 2026-09-16

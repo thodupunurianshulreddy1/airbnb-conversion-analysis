@@ -1,0 +1,4 @@
+device,views,saw_price,checkouts,bookings,view_to_booking_pct,checkout_to_booking_pct,payment_failures
+mobile,6250,503,196,38,0.61,19.4,85
+desktop,3249,284,113,50,1.54,44.2,38
+tablet,501,40,14,8,1.6,57.1,4

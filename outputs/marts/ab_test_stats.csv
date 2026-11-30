@@ -1,0 +1,3 @@
+metric,control,treatment,rel_lift_pct,diff_ci_low,diff_ci_high,diff_unit,p_value,significant
+"Conversion (view to booking, %)",1.08,2.12,96.3,0.55,1.53,percentage points,3.4e-05,yes
+Host revenue per view (EUR),9.42,13.13,39.4,-0.28,7.53,EUR (bootstrap),,not yet

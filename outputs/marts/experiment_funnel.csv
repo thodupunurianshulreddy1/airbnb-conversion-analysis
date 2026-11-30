@@ -1,0 +1,3 @@
+variant,views,saw_price,checkouts,bookings,conversion_pct,price_to_checkout_pct,gross_booking_value,host_revenue,host_revenue_per_view,avg_host_revenue_per_booking
+A_control,5000,442,151,54,1.08,34.2,53711.1,47115.0,9.423,872.5
+B_treatment,5000,479,305,106,2.12,63.7,74858.1,65665.0,13.133,619.48

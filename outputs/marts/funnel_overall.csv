@@ -1,0 +1,8 @@
+step_no,step,sessions,pct_of_views,step_conversion_pct,lost_sessions
+1,Listing view,10000,100.0,,
+2,Engaged (photos/reviews),5531,55.31,55.3,4469
+3,Dates selected,2126,21.26,38.4,3405
+4,Dates available,1566,15.66,73.7,560
+5,Saw full price breakdown,827,8.27,52.8,739
+6,Started checkout,323,3.23,39.1,504
+7,Booking confirmed,96,0.96,29.7,227
